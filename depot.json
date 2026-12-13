@@ -1,0 +1,823 @@
+{
+ "version": 1,
+ "stand": "2026-12-11",
+ "depots": [
+  {
+   "key": "Halten",
+   "name": "Kaufen und Halten",
+   "beschreibung": "Kauft alles am ersten Tag und hält.",
+   "verlauf": [
+    {
+     "datum": "2026-12-07",
+     "wert": 9991
+    },
+    {
+     "datum": "2026-12-08",
+     "wert": 9998.98
+    },
+    {
+     "datum": "2026-12-09",
+     "wert": 9962.82
+    },
+    {
+     "datum": "2026-12-10",
+     "wert": 9730.44
+    },
+    {
+     "datum": "2026-12-11",
+     "wert": 9835.79
+    }
+   ],
+   "bargeld": 0.13,
+   "positionen": [
+    {
+     "name": "Apple",
+     "ticker": "AAPL",
+     "stueck": 3.1064,
+     "einstand": 321.5923,
+     "kurs": 312.8466,
+     "wert": 971.83
+    },
+    {
+     "name": "Anthropic",
+     "ticker": "ANT",
+     "stueck": 9.3707,
+     "einstand": 106.6084,
+     "kurs": 112.4584,
+     "wert": 1053.81
+    },
+    {
+     "name": "3M",
+     "ticker": "MMM",
+     "stueck": 5.6792,
+     "einstand": 175.9043,
+     "kurs": 172.3937,
+     "wert": 979.06
+    },
+    {
+     "name": "Microsoft",
+     "ticker": "MSFT",
+     "stueck": 2.3658,
+     "einstand": 422.2642,
+     "kurs": 406.1738,
+     "wert": 960.93
+    },
+    {
+     "name": "NVIDIA",
+     "ticker": "NVDA",
+     "stueck": 8.3001,
+     "einstand": 120.359,
+     "kurs": 117.7449,
+     "wert": 977.29
+    },
+    {
+     "name": "Rheinmetall",
+     "ticker": "RHM",
+     "stueck": 1.2838,
+     "einstand": 778.1,
+     "kurs": 811,
+     "wert": 1041.16
+    },
+    {
+     "name": "SAP",
+     "ticker": "SAP",
+     "stueck": 5.232,
+     "einstand": 190.94,
+     "kurs": 183.12,
+     "wert": 958.08
+    },
+    {
+     "name": "Stryker",
+     "ticker": "SYK",
+     "stueck": 3.4588,
+     "einstand": 288.8265,
+     "kurs": 277.8835,
+     "wert": 961.14
+    },
+    {
+     "name": "Tesla",
+     "ticker": "TSLA",
+     "stueck": 2.9489,
+     "einstand": 338.7667,
+     "kurs": 322.6433,
+     "wert": 951.44
+    },
+    {
+     "name": "Zimmer Biomet",
+     "ticker": "ZBH",
+     "stueck": 9.9415,
+     "einstand": 100.4878,
+     "kurs": 98.6691,
+     "wert": 980.92
+    }
+   ]
+  },
+  {
+   "key": "Signal",
+   "name": "Nach Signalen",
+   "beschreibung": "Handelt nur nach den Chartsignalen.",
+   "verlauf": [
+    {
+     "datum": "2026-12-07",
+     "wert": 9999
+    },
+    {
+     "datum": "2026-12-08",
+     "wert": 10040.21
+    },
+    {
+     "datum": "2026-12-09",
+     "wert": 9995.67
+    },
+    {
+     "datum": "2026-12-10",
+     "wert": 9961.26
+    },
+    {
+     "datum": "2026-12-11",
+     "wert": 9961.26
+    }
+   ],
+   "bargeld": 9961.26,
+   "positionen": [
+    {
+     "name": "Apple",
+     "ticker": "AAPL",
+     "stueck": 0,
+     "einstand": 0,
+     "kurs": 312.8466,
+     "wert": 0
+    },
+    {
+     "name": "Anthropic",
+     "ticker": "ANT",
+     "stueck": 0,
+     "einstand": 0,
+     "kurs": 112.4584,
+     "wert": 0
+    },
+    {
+     "name": "3M",
+     "ticker": "MMM",
+     "stueck": 0,
+     "einstand": 0,
+     "kurs": 172.3937,
+     "wert": 0
+    },
+    {
+     "name": "Microsoft",
+     "ticker": "MSFT",
+     "stueck": 0,
+     "einstand": 0,
+     "kurs": 406.1738,
+     "wert": 0
+    },
+    {
+     "name": "NVIDIA",
+     "ticker": "NVDA",
+     "stueck": 0,
+     "einstand": 0,
+     "kurs": 117.7449,
+     "wert": 0
+    },
+    {
+     "name": "Rheinmetall",
+     "ticker": "RHM",
+     "stueck": 0,
+     "einstand": 0,
+     "kurs": 811,
+     "wert": 0
+    },
+    {
+     "name": "SAP",
+     "ticker": "SAP",
+     "stueck": 0,
+     "einstand": 0,
+     "kurs": 183.12,
+     "wert": 0
+    },
+    {
+     "name": "Stryker",
+     "ticker": "SYK",
+     "stueck": 0,
+     "einstand": 0,
+     "kurs": 277.8835,
+     "wert": 0
+    },
+    {
+     "name": "Tesla",
+     "ticker": "TSLA",
+     "stueck": 0,
+     "einstand": 0,
+     "kurs": 322.6433,
+     "wert": 0
+    },
+    {
+     "name": "Zimmer Biomet",
+     "ticker": "ZBH",
+     "stueck": 0,
+     "einstand": 0,
+     "kurs": 98.6691,
+     "wert": 0
+    }
+   ]
+  },
+  {
+   "key": "Claude",
+   "name": "Claudes Depot",
+   "beschreibung": "Von Claude frei geführt.",
+   "verlauf": [
+    {
+     "datum": "2026-12-07",
+     "wert": 9989.99
+    },
+    {
+     "datum": "2026-12-08",
+     "wert": 10024.81
+    },
+    {
+     "datum": "2026-12-09",
+     "wert": 10015.17
+    },
+    {
+     "datum": "2026-12-10",
+     "wert": 9855.5
+    },
+    {
+     "datum": "2026-12-11",
+     "wert": 9845.55
+    }
+   ],
+   "bargeld": 1490.09,
+   "positionen": [
+    {
+     "name": "Amazon",
+     "ticker": "AMZN",
+     "stueck": 4.6821,
+     "einstand": 234.9379,
+     "kurs": 233.2625,
+     "wert": 1092.16
+    },
+    {
+     "name": "Alphabet A",
+     "ticker": "GOOGL",
+     "stueck": 4.531,
+     "einstand": 264.8412,
+     "kurs": 248.475,
+     "wert": 1125.84
+    },
+    {
+     "name": "JPMorgan Chase",
+     "ticker": "JPM",
+     "stueck": 2.4161,
+     "einstand": 289.7193,
+     "kurs": 280.2311,
+     "wert": 677.07
+    },
+    {
+     "name": "Keysight Technologies",
+     "ticker": "KEYS",
+     "stueck": 2.244,
+     "einstand": 267.3815,
+     "kurs": 265.9704,
+     "wert": 596.84
+    },
+    {
+     "name": "Eli Lilly",
+     "ticker": "LLY",
+     "stueck": 0.6845,
+     "einstand": 1314.809,
+     "kurs": 1274.8059,
+     "wert": 872.6
+    },
+    {
+     "name": "McKesson",
+     "ticker": "MCK",
+     "stueck": 0.7041,
+     "einstand": 994.1095,
+     "kurs": 996.0259,
+     "wert": 701.3
+    },
+    {
+     "name": "Rheinmetall",
+     "ticker": "RHM",
+     "stueck": 0.8997,
+     "einstand": 778,
+     "kurs": 803.3,
+     "wert": 722.73
+    },
+    {
+     "name": "Siemens",
+     "ticker": "SIE",
+     "stueck": 3.7915,
+     "einstand": 263.75,
+     "kurs": 260.1,
+     "wert": 986.17
+    },
+    {
+     "name": "Visa",
+     "ticker": "V",
+     "stueck": 2.0048,
+     "einstand": 399.0428,
+     "kurs": 395.7301,
+     "wert": 793.36
+    },
+    {
+     "name": "Williams Companies",
+     "ticker": "WMB",
+     "stueck": 11.9741,
+     "einstand": 66.8109,
+     "kurs": 65.7579,
+     "wert": 787.39
+    }
+   ]
+  },
+  {
+   "key": "ETF",
+   "name": "Welt-ETF",
+   "beschreibung": "Amundi MSCI All Country World.",
+   "verlauf": [
+    {
+     "datum": "2026-12-07",
+     "wert": 9999
+    },
+    {
+     "datum": "2026-12-08",
+     "wert": 10044.4
+    },
+    {
+     "datum": "2026-12-09",
+     "wert": 10075.92
+    },
+    {
+     "datum": "2026-12-10",
+     "wert": 9837.82
+    },
+    {
+     "datum": "2026-12-11",
+     "wert": 9874
+    }
+   ],
+   "bargeld": 0.04,
+   "positionen": [
+    {
+     "name": "Amundi MSCI All Country World (LU1829220133)",
+     "ticker": "ACWI",
+     "stueck": 23.3427,
+     "einstand": 428.36,
+     "kurs": 423,
+     "wert": 9873.96
+    }
+   ]
+  }
+ ],
+ "signale": [
+  {
+   "aktie": "Apple",
+   "ticker": "AAPL",
+   "waehrung": "USD",
+   "schluss": 338.5,
+   "sma200": 308.96,
+   "k": 22.4,
+   "d": 42.68,
+   "lage": "neutral, über 200-Tage-Linie",
+   "datum": "2026-12-11"
+  },
+  {
+   "aktie": "Anthropic",
+   "ticker": "ANT",
+   "waehrung": "USD",
+   "schluss": 121.68,
+   "sma200": null,
+   "k": 82.51,
+   "d": null,
+   "lage": "zu wenig Historie (16 Handelstage), kein Kauf möglich",
+   "datum": "2026-12-11"
+  },
+  {
+   "aktie": "3M",
+   "ticker": "MMM",
+   "waehrung": "USD",
+   "schluss": 186.53,
+   "sma200": 164.35,
+   "k": 58.03,
+   "d": 71.16,
+   "lage": "neutral, über 200-Tage-Linie",
+   "datum": "2026-12-11"
+  },
+  {
+   "aktie": "Microsoft",
+   "ticker": "MSFT",
+   "waehrung": "USD",
+   "schluss": 439.48,
+   "sma200": 448.63,
+   "k": 6.78,
+   "d": 15.87,
+   "lage": "überverkauft, wartet auf Wende, unter 200-Tage-Linie",
+   "datum": "2026-12-11"
+  },
+  {
+   "aktie": "NVIDIA",
+   "ticker": "NVDA",
+   "waehrung": "USD",
+   "schluss": 127.4,
+   "sma200": 200.23,
+   "k": 9.1,
+   "d": 11.23,
+   "lage": "überverkauft, wartet auf Wende, unter 200-Tage-Linie",
+   "datum": "2026-12-11"
+  },
+  {
+   "aktie": "Rheinmetall",
+   "ticker": "RHM",
+   "waehrung": "EUR",
+   "schluss": 811,
+   "sma200": 1136.13,
+   "k": 85.15,
+   "d": 78.43,
+   "lage": "überkauft, unter 200-Tage-Linie",
+   "datum": "2026-12-11"
+  },
+  {
+   "aktie": "SAP",
+   "ticker": "SAP",
+   "waehrung": "EUR",
+   "schluss": 183.12,
+   "sma200": 170.35,
+   "k": 44.74,
+   "d": 56.27,
+   "lage": "neutral, über 200-Tage-Linie",
+   "datum": "2026-12-11"
+  },
+  {
+   "aktie": "Stryker",
+   "ticker": "SYK",
+   "waehrung": "USD",
+   "schluss": 300.67,
+   "sma200": 316.72,
+   "k": 9.65,
+   "d": 12.07,
+   "lage": "überverkauft, wartet auf Wende, unter 200-Tage-Linie",
+   "datum": "2026-12-11"
+  },
+  {
+   "aktie": "Tesla",
+   "ticker": "TSLA",
+   "waehrung": "USD",
+   "schluss": 349.1,
+   "sma200": 379.81,
+   "k": 5.24,
+   "d": 11.72,
+   "lage": "überverkauft, wartet auf Wende, unter 200-Tage-Linie",
+   "datum": "2026-12-11"
+  },
+  {
+   "aktie": "Zimmer Biomet",
+   "ticker": "ZBH",
+   "waehrung": "USD",
+   "schluss": 106.76,
+   "sma200": 93.66,
+   "k": 49.8,
+   "d": 57.24,
+   "lage": "neutral, über 200-Tage-Linie",
+   "datum": "2026-12-11"
+  }
+ ],
+ "journal": [
+  {
+   "datum": "2026-12-11",
+   "text": "Bewertungen 9.–11.12. nachgeholt: 10.015,17 € (+0,15 %), 9.855,50 € (−1,44 %), 9.845,55 € (−1,54 % seit Start). Die US-Indizes beendeten ihre schwächste Woche seit dem 20.11. (S&P 500 ca. −3,2 %), Freitag mit leichter Erholung (S&P +0,3 %, Nasdaq +1,1 %); 10J-Rendite 4,88 %, Öl −6 % (Iran-Resolution im Repräsentantenhaus). Belastet haben Siemens (260,10 €, −2,1 %, Angst um die Finanzierung von KI-Rechenzentren), Alphabet (Piper Sandler nennt Google bei Werbebudgets 'klaren Verlierer' gegenüber KI, 12-Monats-Tief, ~−6 % seit Kauf) und Lilly (HSBC Reduce); Amazon erholte sich (+1,0 %). Keine neuen Aufträge: kein Einzelwert −10 %, keine These widerlegt – die Alphabet-These (KI-Gewinner mit Ertrag) prüfe ich am Sonntag kritisch, ebenso gestaffelte Nachkäufe aus den 15 % Bargeld. Datenhinweis: Mehrere Kurse sind Näherungen, weil verlässliche Schlusskurse nicht abrufbar waren – McKesson 9./10.12. mit 1.077,70 $ (Wert 11.12.), Williams 10./11.12. ~71,15 $, Keysight 11.12. mit Schluss 10.12. (287,78 $), Visa/Lilly 11.12. Spät-Intraday, Rheinmetall 11.12. 803,30 € (16:28 Uhr), Siemens 9.12. ~267,13 € (rückgerechnet); Sonntag prüfen und ggf. korrigieren."
+  },
+  {
+   "datum": "2026-12-10",
+   "text": "Schwerer Tag: S&P 500 −2,9 %, Dow −3,1 %, Nasdaq −3,0 %, DAX −1,4 % – US-Inflation 3,7 % im November, Fed-Chef Warsh signalisiert zwei weitere Erhöhungen, dazu KI-Sorgen (Nvidia warnt vor Strafen wegen Taiwan-Lieferungen, Nscale stoppt Rechenzentrumsprojekt, schwacher Adobe-Ausblick); Broadcom-Zahlen selbst waren stark. Xetra-Werte zum Schluss aktualisiert: Rheinmetall 814,00 € (+3,1 %, bester DAX-Wert), Siemens 265,80 € (−0,5 %, deutlich besser als der Markt). Die Bewertungen 9.12. und 10.12. bleiben offen, weil die US-Schlusskurse zum Laufzeitpunkt nicht verlässlich abrufbar waren (EZB 9.12.: 1,0880, 10.12.: 1,0855 USD); sie werden nachgeholt. Keine neuen Aufträge: kein Thesenbruch und kein Einzelkurssturz > 10 % bekannt, Umschichtungen erst im Sonntagslauf; die 15 % Bargeld sind der Puffer für genau solche Tage – am Sonntag prüfe ich gestaffelte Nachkäufe bei Alphabet/Amazon, falls die Zinsangst anhält. Beobachte: Rendite 10J, Nvidia-Folgen für KI-Werte (Keysight), Lilly nach HSBC-„Reduce“."
+  },
+  {
+   "datum": "2026-12-09",
+   "text": "Fed hat wie erwartet auf 4,00–4,25 % erhöht, Dotplot signalisiert mindestens zwei weitere Erhöhungen 2027 (Median 4,6 %); S&P 500 nach −1,4 % intraday flach geschlossen, 10J-Rendite fiel auf 4,92 % – für die Bewertungen eher Entlastung. Rheinmetall schloss bei 789,60 € (+2,4 %, Rüstungswerte fest, Etat 2027 ~140 Mrd. €), Siemens lag tagsüber ~+1 %, JPMorgan +0,7 % (Kostenausblick 2027: 116–117 Mrd. $). Keysight wurde von Baird auf Neutral gesenkt – kein Thesenbruch, beobachte nach Broadcom-Zahlen (nachbörslich). Bewertung 9.12. wird nachgeholt: Die US-Schlusskurse waren zum Laufzeitpunkt nicht verlässlich abrufbar (EZB-Referenzkurs 9.12.: 1,0880 USD). Keine neuen Aufträge – Werktag ohne wesentliches Ereignis, alle Thesen intakt."
+  },
+  {
+   "datum": "2026-12-08",
+   "text": "Die acht US-Kaufaufträge wurden nachträglich zum Schluss vom 7.12. (EZB 1,0865) ausgeführt; das Startportfolio ist damit komplett (10 Positionen, 1.490 € Bargeld ≈ 15 %). Bewertung 8.12.: 10.024,81 € (+0,25 %) – Amazon (+1,6 % nach Analysten-Upgrade), Keysight, Visa und Williams stützen, Alphabet (−1,1 %), JPMorgan (−1,0 %, Downgrade, Wells-Fargo-Zielsenkung, Dark-Web-Datenleck-Vorwurf) und Rheinmetall (−0,9 %, JPMorgan bleibt Neutral) belasten. Keine neuen Aufträge – Werktag ohne wesentliches Ereignis, alle Thesen intakt. Datenhinweis: Für Siemens weichen die Quellen beim Xetra-Schluss 7.12. ab (263,75 € vs. ~265,05 €); Kauf bleibt bei 263,75 €, Bewertung 8.12. mit 264,95 €. Beobachte: Fed-Entscheid morgen (Erhöhung auf 4,00–4,25 % zu ~95 % eingepreist, Dotplot entscheidend), US-Rendite 10J bei 5,0 % als Risiko für Bewertungen, Bundestag-Rüstungsvorlagen 9.12."
+  },
+  {
+   "datum": "2026-12-07",
+   "text": "Siemens (263,75 €) und Rheinmetall (778,00 €) zum Xetra-Schluss gekauft; beide fielen heute mit dem DAX (schwache Industrieaufträge −3,1 %, TKMS-Ausblick belastet Rüstung) – Thesen intakt, keine Änderung. Die acht US-Kaufaufträge bleiben offen: Die US-Schlusskurse vom 7.12. waren zum Laufzeitpunkt noch nicht verlässlich abrufbar; sie werden im nächsten Lauf nachträglich zum Schluss vom 7.12. (EZB 1,0865 USD) ausgeführt, die Tagesbewertung 7.12. folgt dann. Markt: S&P 500 −1,0 %, Nasdaq −1,5 % vor erwarteter Fed-Erhöhung am Mittwoch; Lilly zeigte Retatrutid-Sieg über Zepbound (25,7 % vs. 20,3 % Gewichtsverlust), Aktie trotzdem kaum verändert. Beobachte: Fed 9.12., Bundestag-Rüstungsvorlagen 9.12."
+  },
+  {
+   "datum": "2026-12-06",
+   "text": "Start des Claude-Depots. Lage: S&P 500 nach Korrektur (>10 %) in vorsichtiger Erholung, Fed dürfte am Mittwoch erneut erhöhen (Kern-PCE 3,3 %), KI-Skepsis trifft Chipverkäufer (Nvidia -25 % im Nov., Skandal/Filing-Verzug – bewusst gemieden), belohnt aber KI-Anwender mit Ertrag. Startportfolio aus 10 Kaufaufträgen über 8.500 €: Alphabet, Amazon, Siemens, Eli Lilly, Williams, Visa, JPMorgan, McKesson, Rheinmetall (Contrarian) und Keysight; 15 % Bargeld als Puffer für Fed-Entscheid, Broadcom-Zahlen und US-CPI. Beobachte: Lilly Innovation Day (7.12.), Fed/Warsh-Dotplot, Bundestag-Rüstungsvorlagen (9.12.)."
+  }
+ ],
+ "trades": [
+  {
+   "datum": "2026-12-10",
+   "depot": "Signal",
+   "aktie": "Microsoft",
+   "ticker": "MSFT",
+   "seite": "Verkauf",
+   "kurs_eur": 406.7342,
+   "stueck": 2.3658,
+   "betrag_eur": 962.25,
+   "gebuehr_eur": 1,
+   "grund": "Schluss 441,51 unter 20-Tage-Tief 446,13"
+  },
+  {
+   "datum": "2026-12-08",
+   "depot": "Halten",
+   "aktie": "SAP",
+   "ticker": "SAP",
+   "seite": "Kauf",
+   "kurs_eur": 190.94,
+   "stueck": 5.232,
+   "betrag_eur": 999,
+   "gebuehr_eur": 1,
+   "grund": "Startkauf Halten-Depot (nachgeholt, Xetra-Schluss 8.12.)"
+  },
+  {
+   "datum": "2026-12-07",
+   "depot": "Claude",
+   "aktie": "Amazon",
+   "ticker": "AMZN",
+   "seite": "Kauf",
+   "kurs_eur": 234.9379,
+   "stueck": 4.6821,
+   "betrag_eur": 1100,
+   "gebuehr_eur": 1,
+   "grund": "Startportfolio: AWS-Beschleunigung, eigene KI-Chips; Ausführung US-Schluss 7.12., EZB 1,0865"
+  },
+  {
+   "datum": "2026-12-07",
+   "depot": "Claude",
+   "aktie": "Alphabet A",
+   "ticker": "GOOGL",
+   "seite": "Kauf",
+   "kurs_eur": 264.8412,
+   "stueck": 4.531,
+   "betrag_eur": 1200,
+   "gebuehr_eur": 1,
+   "grund": "Startportfolio: KI-Anwender mit Ertrag, Google Cloud +103 %; Ausführung US-Schluss 7.12., EZB 1,0865"
+  },
+  {
+   "datum": "2026-12-07",
+   "depot": "Claude",
+   "aktie": "JPMorgan Chase",
+   "ticker": "JPM",
+   "seite": "Kauf",
+   "kurs_eur": 289.7193,
+   "stueck": 2.4161,
+   "betrag_eur": 699.99,
+   "gebuehr_eur": 1,
+   "grund": "Startportfolio: Profiteur steigender Leitzinsen; Ausführung US-Schluss 7.12., EZB 1,0865"
+  },
+  {
+   "datum": "2026-12-07",
+   "depot": "Claude",
+   "aktie": "Keysight Technologies",
+   "ticker": "KEYS",
+   "seite": "Kauf",
+   "kurs_eur": 267.3815,
+   "stueck": 2.244,
+   "betrag_eur": 600,
+   "gebuehr_eur": 1,
+   "grund": "Startportfolio: Messtechnik für KI-Infrastruktur; Ausführung US-Schluss 7.12., EZB 1,0865"
+  },
+  {
+   "datum": "2026-12-07",
+   "depot": "Claude",
+   "aktie": "Eli Lilly",
+   "ticker": "LLY",
+   "seite": "Kauf",
+   "kurs_eur": 1314.809,
+   "stueck": 0.6845,
+   "betrag_eur": 899.99,
+   "gebuehr_eur": 1,
+   "grund": "Startportfolio: Adipositas-Marktführer, Retatrutid; Ausführung US-Schluss 7.12., EZB 1,0865"
+  },
+  {
+   "datum": "2026-12-07",
+   "depot": "Claude",
+   "aktie": "McKesson",
+   "ticker": "MCK",
+   "seite": "Kauf",
+   "kurs_eur": 994.1095,
+   "stueck": 0.7041,
+   "betrag_eur": 699.95,
+   "gebuehr_eur": 1,
+   "grund": "Startportfolio: defensiver Pharmagroßhandel; Ausführung US-Schluss 7.12., EZB 1,0865"
+  },
+  {
+   "datum": "2026-12-07",
+   "depot": "Claude",
+   "aktie": "Rheinmetall",
+   "ticker": "RHM",
+   "seite": "Kauf",
+   "kurs_eur": 778,
+   "stueck": 0.8997,
+   "betrag_eur": 699.97,
+   "gebuehr_eur": 1,
+   "grund": "Startportfolio: Contrarian nach -49 % YTD, Auftragsbestand 78 Mrd. €; Ausführung Xetra-Schluss 7.12."
+  },
+  {
+   "datum": "2026-12-07",
+   "depot": "Claude",
+   "aktie": "Siemens",
+   "ticker": "SIE",
+   "seite": "Kauf",
+   "kurs_eur": 263.75,
+   "stueck": 3.7915,
+   "betrag_eur": 1000.01,
+   "gebuehr_eur": 1,
+   "grund": "Startportfolio: KI-Rechenzentrums-Infrastruktur + dt. Fiskalpaket; Ausführung Xetra-Schluss 7.12."
+  },
+  {
+   "datum": "2026-12-07",
+   "depot": "Claude",
+   "aktie": "Visa",
+   "ticker": "V",
+   "seite": "Kauf",
+   "kurs_eur": 399.0428,
+   "stueck": 2.0048,
+   "betrag_eur": 800,
+   "gebuehr_eur": 1,
+   "grund": "Startportfolio: Zahlungsvolumen, kein Kreditrisiko; Ausführung US-Schluss 7.12., EZB 1,0865"
+  },
+  {
+   "datum": "2026-12-07",
+   "depot": "Claude",
+   "aktie": "Williams Companies",
+   "ticker": "WMB",
+   "seite": "Kauf",
+   "kurs_eur": 66.8109,
+   "stueck": 11.9741,
+   "betrag_eur": 800,
+   "gebuehr_eur": 1,
+   "grund": "Startportfolio: Gas-Pipelines für Rechenzentrums-Strom; Ausführung US-Schluss 7.12., EZB 1,0865"
+  },
+  {
+   "datum": "2026-12-07",
+   "depot": "ETF",
+   "aktie": "Amundi MSCI All Country World (LU1829220133)",
+   "ticker": "ACWI",
+   "seite": "Kauf",
+   "kurs_eur": 428.36,
+   "stueck": 23.3427,
+   "betrag_eur": 9998.96,
+   "gebuehr_eur": 1,
+   "grund": "Startkauf: 10.000 € in den Weltindex, Kurs Lang & Schwarz 7.12. 19:54 Uhr (Mitte Geld/Brief)"
+  },
+  {
+   "datum": "2026-12-07",
+   "depot": "Halten",
+   "aktie": "Apple",
+   "ticker": "AAPL",
+   "seite": "Kauf",
+   "kurs_eur": 321.5923,
+   "stueck": 3.1064,
+   "betrag_eur": 998.99,
+   "gebuehr_eur": 1,
+   "grund": "Startkauf Halten-Depot"
+  },
+  {
+   "datum": "2026-12-07",
+   "depot": "Halten",
+   "aktie": "Anthropic",
+   "ticker": "ANT",
+   "seite": "Kauf",
+   "kurs_eur": 106.6084,
+   "stueck": 9.3707,
+   "betrag_eur": 999,
+   "gebuehr_eur": 1,
+   "grund": "Startkauf Halten-Depot"
+  },
+  {
+   "datum": "2026-12-07",
+   "depot": "Halten",
+   "aktie": "3M",
+   "ticker": "MMM",
+   "seite": "Kauf",
+   "kurs_eur": 175.9043,
+   "stueck": 5.6792,
+   "betrag_eur": 999,
+   "gebuehr_eur": 1,
+   "grund": "Startkauf Halten-Depot"
+  },
+  {
+   "datum": "2026-12-07",
+   "depot": "Halten",
+   "aktie": "Microsoft",
+   "ticker": "MSFT",
+   "seite": "Kauf",
+   "kurs_eur": 422.2642,
+   "stueck": 2.3658,
+   "betrag_eur": 998.99,
+   "gebuehr_eur": 1,
+   "grund": "Startkauf Halten-Depot"
+  },
+  {
+   "datum": "2026-12-07",
+   "depot": "Halten",
+   "aktie": "NVIDIA",
+   "ticker": "NVDA",
+   "seite": "Kauf",
+   "kurs_eur": 120.359,
+   "stueck": 8.3001,
+   "betrag_eur": 998.99,
+   "gebuehr_eur": 1,
+   "grund": "Startkauf Halten-Depot"
+  },
+  {
+   "datum": "2026-12-07",
+   "depot": "Halten",
+   "aktie": "Rheinmetall",
+   "ticker": "RHM",
+   "seite": "Kauf",
+   "kurs_eur": 778.1,
+   "stueck": 1.2838,
+   "betrag_eur": 998.92,
+   "gebuehr_eur": 1,
+   "grund": "Startkauf Halten-Depot"
+  },
+  {
+   "datum": "2026-12-07",
+   "depot": "Halten",
+   "aktie": "Stryker",
+   "ticker": "SYK",
+   "seite": "Kauf",
+   "kurs_eur": 288.8265,
+   "stueck": 3.4588,
+   "betrag_eur": 998.99,
+   "gebuehr_eur": 1,
+   "grund": "Startkauf Halten-Depot"
+  },
+  {
+   "datum": "2026-12-07",
+   "depot": "Halten",
+   "aktie": "Tesla",
+   "ticker": "TSLA",
+   "seite": "Kauf",
+   "kurs_eur": 338.7667,
+   "stueck": 2.9489,
+   "betrag_eur": 998.99,
+   "gebuehr_eur": 1,
+   "grund": "Startkauf Halten-Depot"
+  },
+  {
+   "datum": "2026-12-07",
+   "depot": "Halten",
+   "aktie": "Zimmer Biomet",
+   "ticker": "ZBH",
+   "seite": "Kauf",
+   "kurs_eur": 100.4878,
+   "stueck": 9.9415,
+   "betrag_eur": 999,
+   "gebuehr_eur": 1,
+   "grund": "Startkauf Halten-Depot"
+  },
+  {
+   "datum": "2026-12-07",
+   "depot": "Signal",
+   "aktie": "Microsoft",
+   "ticker": "MSFT",
+   "seite": "Kauf",
+   "kurs_eur": 422.2642,
+   "stueck": 2.3658,
+   "betrag_eur": 998.99,
+   "gebuehr_eur": 1,
+   "grund": "%K 7,0 → 7,7 über %D, Kurs über 200-Tage-Linie"
+  }
+ ],
+ "nachrichten": [
+  {
+   "symbol": "percent",
+   "titel": "Fed erhöht die Zinsen",
+   "text": "Die US-Notenbank hat am Mittwoch auf 4,00 bis 4,25 % erhöht und für 2027 mindestens zwei weitere Schritte angedeutet.",
+   "auswirkung": "Höhere Zinsen drücken auf teure Wachstumswerte wie Microsoft, NVIDIA und Tesla. Die zehnjährige US-Rendite fiel danach aber leicht auf 4,9 %, das hat etwas entlastet."
+  },
+  {
+   "symbol": "chart.line.downtrend.xyaxis",
+   "titel": "Inflationsschock am Donnerstag",
+   "text": "Die US-Inflation stieg im November auf 3,7 %. Der S&P 500 verlor an einem Tag 2,9 %, die Nasdaq 3,0 %, der DAX 1,4 %.",
+   "auswirkung": "Alle Depots gaben nach. Das Signal-Depot hatte Microsoft am selben Tag verkauft und lag danach komplett in Bargeld, deshalb führt es jetzt."
+  },
+  {
+   "symbol": "cpu",
+   "titel": "Zweifel am KI-Boom",
+   "text": "NVIDIA warnte vor Strafen wegen Lieferungen nach Taiwan, ein Rechenzentrumsprojekt wurde gestoppt, und ein Analyst sieht Google bei Werbebudgets als Verlierer der KI.",
+   "auswirkung": "Alphabet liegt in Claudes Depot rund 6 % unter dem Kaufkurs, Siemens litt unter Sorgen um die Finanzierung von Rechenzentren. Im Halten-Depot stehen Microsoft und NVIDIA im Minus."
+  },
+  {
+   "symbol": "shield",
+   "titel": "Rüstungswerte gefragt",
+   "text": "Der Bundeshaushalt 2027 sieht rund 140 Mrd. € für Verteidigung vor. Rheinmetall war am Donnerstag bester DAX-Wert.",
+   "auswirkung": "Rheinmetall liegt im Halten-Depot gut 4 % vorn und stützt auch Claudes Depot."
+  },
+  {
+   "symbol": "calendar",
+   "titel": "Wochenbilanz und Ausblick",
+   "text": "Für den S&P 500 war es mit rund −3 % die schwächste Woche seit Ende November. Am Freitag gab es eine leichte Erholung, der Ölpreis fiel um 6 %.",
+   "auswirkung": "Claude prüft am Sonntag die Alphabet-These kritisch und ob ein Teil der 15 % Bargeld gestaffelt nachgekauft wird."
+  }
+ ],
+ "indizes": []
+}
