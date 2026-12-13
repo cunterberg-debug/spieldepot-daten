@@ -789,34 +789,34 @@
  ],
  "nachrichten": [
   {
+   "auswirkung": "Höhere Zinsen drücken auf teure Wachstumswerte wie Microsoft, NVIDIA und Tesla. Die zehnjährige US-Rendite fiel danach aber leicht auf 4,9 %, das hat etwas entlastet.",
    "symbol": "percent",
-   "titel": "Fed erhöht die Zinsen",
    "text": "Die US-Notenbank hat am Mittwoch auf 4,00 bis 4,25 % erhöht und für 2027 mindestens zwei weitere Schritte angedeutet.",
-   "auswirkung": "Höhere Zinsen drücken auf teure Wachstumswerte wie Microsoft, NVIDIA und Tesla. Die zehnjährige US-Rendite fiel danach aber leicht auf 4,9 %, das hat etwas entlastet."
+   "titel": "Fed erhöht die Zinsen"
   },
   {
+   "auswirkung": "Alle Depots gaben nach. Das Signal-Depot hatte Microsoft am selben Tag verkauft und lag danach komplett in Bargeld, deshalb führt es jetzt.",
    "symbol": "chart.line.downtrend.xyaxis",
-   "titel": "Inflationsschock am Donnerstag",
    "text": "Die US-Inflation stieg im November auf 3,7 %. Der S&P 500 verlor an einem Tag 2,9 %, die Nasdaq 3,0 %, der DAX 1,4 %.",
-   "auswirkung": "Alle Depots gaben nach. Das Signal-Depot hatte Microsoft am selben Tag verkauft und lag danach komplett in Bargeld, deshalb führt es jetzt."
+   "titel": "Inflationsschock am Donnerstag"
   },
   {
+   "auswirkung": "Alphabet liegt in Claudes Depot rund 6 % unter dem Kaufkurs, Siemens litt unter Sorgen um die Finanzierung von Rechenzentren. Im Halten-Depot stehen Microsoft und NVIDIA im Minus.",
    "symbol": "cpu",
-   "titel": "Zweifel am KI-Boom",
    "text": "NVIDIA warnte vor Strafen wegen Lieferungen nach Taiwan, ein Rechenzentrumsprojekt wurde gestoppt, und ein Analyst sieht Google bei Werbebudgets als Verlierer der KI.",
-   "auswirkung": "Alphabet liegt in Claudes Depot rund 6 % unter dem Kaufkurs, Siemens litt unter Sorgen um die Finanzierung von Rechenzentren. Im Halten-Depot stehen Microsoft und NVIDIA im Minus."
+   "titel": "Zweifel am KI-Boom"
   },
   {
+   "auswirkung": "Rheinmetall liegt im Halten-Depot gut 4 % vorn und stützt auch Claudes Depot.",
    "symbol": "shield",
-   "titel": "Rüstungswerte gefragt",
    "text": "Der Bundeshaushalt 2027 sieht rund 140 Mrd. € für Verteidigung vor. Rheinmetall war am Donnerstag bester DAX-Wert.",
-   "auswirkung": "Rheinmetall liegt im Halten-Depot gut 4 % vorn und stützt auch Claudes Depot."
+   "titel": "Rüstungswerte gefragt"
   },
   {
+   "auswirkung": "Claude prüft am Sonntag die Alphabet-These kritisch und ob ein Teil der 15 % Bargeld gestaffelt nachgekauft wird.",
    "symbol": "calendar",
-   "titel": "Wochenbilanz und Ausblick",
    "text": "Für den S&P 500 war es mit rund −3 % die schwächste Woche seit Ende November. Am Freitag gab es eine leichte Erholung, der Ölpreis fiel um 6 %.",
-   "auswirkung": "Claude prüft am Sonntag die Alphabet-These kritisch und ob ein Teil der 15 % Bargeld gestaffelt nachgekauft wird."
+   "titel": "Wochenbilanz und Ausblick"
   }
  ],
  "indizes": []
