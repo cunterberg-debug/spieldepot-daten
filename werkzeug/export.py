@@ -80,6 +80,7 @@ daten = {
     "stand": alle_tage[-1] if alle_tage else "",
     "depots": depots,
     "signale": [dict({k: s.get(k) for k in ["aktie", "ticker", "waehrung", "schluss", "sma200", "k", "d", "lage", "datum"]},
+                     beobachtung=bool(s.get("beobachtung")),
                      verlauf=kursverlauf(historie[s["ticker"]]["rows"]) if s["ticker"] in historie else [])
                 for s in sig],
     "journal": sorted([{"datum": j["datum"], "text": j["text"]} for j in jr], key=lambda x: x["datum"], reverse=True),
