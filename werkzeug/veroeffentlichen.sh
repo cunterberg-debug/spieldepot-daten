@@ -26,5 +26,5 @@ print(json.dumps({
     "committer": {"name": "Claude", "email": "claude@anthropic.com"},
 }))
 PY
-curl -sSf -X PUT "${H[@]}" "$API/depot.json" --data @"$W/body.json" \
+curl -sSf -X PUT "${H[@]}" -H "Content-Type: application/json" "$API/depot.json" --data @"$W/body.json" \
   | python3 -c 'import json,sys; d=json.load(sys.stdin); print("Hochgeladen, Commit", d["commit"]["sha"][:7])'
