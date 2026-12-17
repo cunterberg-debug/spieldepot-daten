@@ -64,11 +64,11 @@ def speichere_kurse(ticker, zeilen, nur_schluss=False):
         if nur_schluss:
             w.writerow(["datum", "schluss"])
             for z in sorted(zeilen):
-                w.writerow([z[0], z[3]])
+                w.writerow([z[0], zahl_text(z[3])])
         else:
             w.writerow(["datum", "hoch", "tief", "schluss"])
             for z in sorted(zeilen):
-                w.writerow(list(z))
+                w.writerow([z[0]] + [zahl_text(x) for x in z[1:]])
 
 
 def lade_fx():

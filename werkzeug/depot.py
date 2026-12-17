@@ -157,7 +157,7 @@ def cmd_fx(args):
     with open(os.path.join(kern.KURSE, "EURUSD.csv"), "w", encoding="utf-8") as f:
         f.write("datum,kurs\n")
         for dd in sorted(rows):
-            f.write(f"{dd},{rows[dd]}\n")
+            f.write(f"{dd},{kern.zahl_text(rows[dd])}\n")
     print(f"ok EURUSD {d} {k}")
 
 
