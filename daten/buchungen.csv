@@ -1,0 +1,25 @@
+datum,depot,ticker,seite,stueck,kurs_eur,betrag_eur,gebuehr_eur,grund
+2026-12-07,Claude,AMZN,Kauf,4.6821,234.9379,1100,1,"Startportfolio: AWS-Beschleunigung, eigene KI-Chips; Ausführung US-Schluss 7.12., EZB 1,0865"
+2026-12-07,Claude,GOOGL,Kauf,4.531,264.8412,1200,1,"Startportfolio: KI-Anwender mit Ertrag, Google Cloud +103 %; Ausführung US-Schluss 7.12., EZB 1,0865"
+2026-12-07,Claude,JPM,Kauf,2.4161,289.7193,699.99,1,"Startportfolio: Profiteur steigender Leitzinsen; Ausführung US-Schluss 7.12., EZB 1,0865"
+2026-12-07,Claude,KEYS,Kauf,2.244,267.3815,600,1,"Startportfolio: Messtechnik für KI-Infrastruktur; Ausführung US-Schluss 7.12., EZB 1,0865"
+2026-12-07,Claude,LLY,Kauf,0.6845,1314.809,899.99,1,"Startportfolio: Adipositas-Marktführer, Retatrutid; Ausführung US-Schluss 7.12., EZB 1,0865"
+2026-12-07,Claude,MCK,Kauf,0.7041,994.1095,699.95,1,"Startportfolio: defensiver Pharmagroßhandel; Ausführung US-Schluss 7.12., EZB 1,0865"
+2026-12-07,Claude,RHM,Kauf,0.8997,778,699.97,1,"Startportfolio: Contrarian nach -49 % YTD, Auftragsbestand 78 Mrd. €; Ausführung Xetra-Schluss 7.12."
+2026-12-07,Claude,SIE,Kauf,3.7915,263.75,1000.01,1,Startportfolio: KI-Rechenzentrums-Infrastruktur + dt. Fiskalpaket; Ausführung Xetra-Schluss 7.12.
+2026-12-07,Claude,V,Kauf,2.0048,399.0428,800,1,"Startportfolio: Zahlungsvolumen, kein Kreditrisiko; Ausführung US-Schluss 7.12., EZB 1,0865"
+2026-12-07,Claude,WMB,Kauf,11.9741,66.8109,800,1,"Startportfolio: Gas-Pipelines für Rechenzentrums-Strom; Ausführung US-Schluss 7.12., EZB 1,0865"
+2026-12-07,ETF,ACWI,Kauf,23.3427,428.36,9998.96,1,"Startkauf: 10.000 € in den Weltindex, Kurs Lang & Schwarz 7.12. 19:54 Uhr (Mitte Geld/Brief)"
+2026-12-07,Halten,AAPL,Kauf,3.1064,321.5923,998.99,1,Startkauf Halten-Depot
+2026-12-07,Halten,ANT,Kauf,9.3707,106.6084,999,1,Startkauf Halten-Depot
+2026-12-07,Halten,MMM,Kauf,5.6792,175.9043,999,1,Startkauf Halten-Depot
+2026-12-07,Halten,MSFT,Kauf,2.3658,422.2642,998.99,1,Startkauf Halten-Depot
+2026-12-07,Halten,NVDA,Kauf,8.3001,120.359,998.99,1,Startkauf Halten-Depot
+2026-12-07,Halten,RHM,Kauf,1.2838,778.1,998.92,1,Startkauf Halten-Depot
+2026-12-07,Halten,SYK,Kauf,3.4588,288.8265,998.99,1,Startkauf Halten-Depot
+2026-12-07,Halten,TSLA,Kauf,2.9489,338.7667,998.99,1,Startkauf Halten-Depot
+2026-12-07,Halten,ZBH,Kauf,9.9415,100.4878,999,1,Startkauf Halten-Depot
+2026-12-07,Signal,MSFT,Kauf,2.3658,422.2642,998.99,1,"%K 7,0 → 7,7 über %D, Kurs über 200-Tage-Linie"
+2026-12-08,Halten,SAP,Kauf,5.232,190.94,999,1,"Startkauf Halten-Depot (nachgeholt, Xetra-Schluss 8.12.)"
+2026-12-10,Signal,MSFT,Verkauf,2.3658,406.7342,962.25,1,"Schluss 441,51 unter 20-Tage-Tief 446,13"
+2026-12-14,Claude,ALV,Kauf,1.7648,453.3,799.98,1,"Defensive, zinsprofitierende Beimischung gegen US-Tech/KI-Klumpenrisiko; Ausführung Schluss 14.12. (453,30 €, Börse Stuttgart – Xetra-Schluss nicht abrufbar)"

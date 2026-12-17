@@ -1,0 +1,165 @@
+{
+ "start": "2026-12-07",
+ "startkapital_eur": 10000,
+ "gebuehr_eur": 1,
+ "depots": [
+  {
+   "key": "Halten",
+   "name": "Kaufen und Halten",
+   "beschreibung": "Kauft alles am ersten Tag und hält.",
+   "farbe": "gelb"
+  },
+  {
+   "key": "Signal",
+   "name": "Nach Signalen",
+   "beschreibung": "Handelt nur nach den Chartsignalen.",
+   "farbe": "gruen"
+  },
+  {
+   "key": "Claude",
+   "name": "Claudes Depot",
+   "beschreibung": "Von Claude frei geführt.",
+   "farbe": "blau"
+  },
+  {
+   "key": "ETF",
+   "name": "Welt-ETF",
+   "beschreibung": "Amundi MSCI All Country World.",
+   "farbe": "rot"
+  }
+ ],
+ "signal_aktien": [
+  "NVDA",
+  "ANT",
+  "MSFT",
+  "SYK",
+  "ZBH",
+  "MMM",
+  "AAPL",
+  "TSLA",
+  "RHM",
+  "SAP"
+ ],
+ "signal_budget_eur": 1000,
+ "beobachtung": [
+  "JNJ"
+ ],
+ "indizes": {
+  "DAX": "DAX",
+  "SP500": "S&P 500"
+ },
+ "wertpapiere": {
+  "AAPL": {
+   "name": "Apple",
+   "waehrung": "USD",
+   "boerse": "Nasdaq"
+  },
+  "ACWI": {
+   "name": "Amundi MSCI All Country World",
+   "waehrung": "EUR",
+   "boerse": "Xetra",
+   "isin": "LU1829220133",
+   "art": "ETF"
+  },
+  "ALV": {
+   "name": "Allianz",
+   "waehrung": "EUR",
+   "boerse": "Xetra"
+  },
+  "AMZN": {
+   "name": "Amazon",
+   "waehrung": "USD",
+   "boerse": "Nasdaq"
+  },
+  "ANT": {
+   "name": "Anthropic",
+   "waehrung": "USD",
+   "boerse": "Nasdaq"
+  },
+  "GOOGL": {
+   "name": "Alphabet A",
+   "waehrung": "USD",
+   "boerse": "Nasdaq"
+  },
+  "JNJ": {
+   "name": "Johnson & Johnson",
+   "waehrung": "USD",
+   "boerse": "NYSE"
+  },
+  "JPM": {
+   "name": "JPMorgan Chase",
+   "waehrung": "USD",
+   "boerse": "NYSE"
+  },
+  "KEYS": {
+   "name": "Keysight Technologies",
+   "waehrung": "USD",
+   "boerse": "NYSE"
+  },
+  "LLY": {
+   "name": "Eli Lilly",
+   "waehrung": "USD",
+   "boerse": "NYSE"
+  },
+  "MCK": {
+   "name": "McKesson",
+   "waehrung": "USD",
+   "boerse": "NYSE"
+  },
+  "MMM": {
+   "name": "3M",
+   "waehrung": "USD",
+   "boerse": "NYSE"
+  },
+  "MSFT": {
+   "name": "Microsoft",
+   "waehrung": "USD",
+   "boerse": "Nasdaq"
+  },
+  "NVDA": {
+   "name": "NVIDIA",
+   "waehrung": "USD",
+   "boerse": "Nasdaq"
+  },
+  "RHM": {
+   "name": "Rheinmetall",
+   "waehrung": "EUR",
+   "boerse": "Xetra"
+  },
+  "SAP": {
+   "name": "SAP",
+   "waehrung": "EUR",
+   "boerse": "Xetra"
+  },
+  "SIE": {
+   "name": "Siemens",
+   "waehrung": "EUR",
+   "boerse": "Xetra"
+  },
+  "SYK": {
+   "name": "Stryker",
+   "waehrung": "USD",
+   "boerse": "NYSE"
+  },
+  "TSLA": {
+   "name": "Tesla",
+   "waehrung": "USD",
+   "boerse": "Nasdaq"
+  },
+  "V": {
+   "name": "Visa",
+   "waehrung": "USD",
+   "boerse": "NYSE"
+  },
+  "WMB": {
+   "name": "Williams Companies",
+   "waehrung": "USD",
+   "boerse": "NYSE"
+  },
+  "ZBH": {
+   "name": "Zimmer Biomet",
+   "waehrung": "USD",
+   "boerse": "NYSE"
+  }
+ }
+}

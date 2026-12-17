@@ -1,0 +1,35 @@
+{
+ "datum": "2026-12-16",
+ "items": [
+  {
+   "auswirkung": "NVIDIA im Halten-Depot erholte sich um 3,4 % auf rund 123 $; Apple (−0,3 %) und Tesla (−0,7 %) machten nicht mit, Amazon im Claude-Depot gab leicht nach.",
+   "symbol": "cpu",
+   "text": "Der S&P 500 stieg um 1,2 % auf 6.974 Punkte, der Nasdaq um 1,5 % – der größte Tagesgewinn seit Ende November. Auslöser waren Berichte über mehr US-Chipexporte nach China und ein 8,5-Mrd.-$-Speicherdeal von Apple mit Micron (+7,9 %), AMD +9,3 %.",
+   "titel": "Chipwerte drehen Wall Street"
+  },
+  {
+   "auswirkung": "Die deutschen Werte in Halten (SAP, Rheinmetall) und Claude (Siemens, Allianz, Rheinmetall) laufen damit diese Woche schwächer als die US-Titel.",
+   "symbol": "chart.line.downtrend.xyaxis",
+   "text": "Der DAX fiel um 1,3 % auf 24.823 Punkte und rutschte unter die 200-Tage-Linie. Belastend waren KI-Renditezweifel, steigende Zinsen und eine unerwartet schwächere Stimmung in der Eurozone.",
+   "titel": "DAX unter 200-Tage-Linie"
+  },
+  {
+   "auswirkung": "In Halten und Claude bleibt Rheinmetall nur noch knapp über dem Kaufkurs von rund 778 €; das Signal-Depot hält weiter nur Bargeld.",
+   "symbol": "shield",
+   "text": "Rheinmetall war mit −5,2 % größter DAX-Verlierer, nachdem die Aktie am Vortag noch 4,1 % zugelegt hatte.",
+   "titel": "Rheinmetall gibt Gewinne ab"
+  },
+  {
+   "auswirkung": "Stärkt die Wachstumsthese der Lilly-Position im Claude-Depot, auch wenn der Kurs kurzfristig nicht reagiert.",
+   "symbol": "cross.case",
+   "text": "Die EU hat Eli Lillys Abnehmpille Foundayo für Adipositas und Typ-2-Diabetes zugelassen; die Aktie gab dennoch rund 1,5 % nach.",
+   "titel": "EU-Zulassung für Lilly-Pille"
+  },
+  {
+   "auswirkung": "Micron entscheidet über die Fortsetzung der Chip-Erholung (NVIDIA, Keysight); ein EZB-Zinsschritt würde Allianz stützen, DAX-Werte aber weiter belasten.",
+   "symbol": "calendar",
+   "text": "Donnerstag entscheiden EZB und Bank of England über die Zinsen, nach US-Börsenschluss legt Micron Zahlen vor (Optionsmarkt erwartet ±8 %). Freitag folgen Bank of Japan und der große Verfallstag.",
+   "titel": "EZB und Micron morgen"
+  }
+ ]
+}

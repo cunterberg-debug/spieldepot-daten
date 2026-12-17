@@ -1,0 +1,39 @@
+{
+ "signal_bis": {
+  "NVDA": "2026-12-15",
+  "ANT": "2026-12-15",
+  "MSFT": "2026-12-15",
+  "SYK": "2026-12-15",
+  "ZBH": "2026-12-15",
+  "MMM": "2026-12-15",
+  "AAPL": "2026-12-15",
+  "TSLA": "2026-12-15",
+  "RHM": "2026-12-15",
+  "SAP": "2026-12-15"
+ },
+ "kursquellen": {
+  "AAPL": "chartexchange.com historical",
+  "ANT": "chartexchange.com historical",
+  "JNJ": "quiverquant.com, abgeglichen mit stockanalysis.com und twelvedata.com (Stand 2026-12-11); nur beobachtet",
+  "MMM": "chartexchange.com historical",
+  "MSFT": "chartexchange.com historical",
+  "NVDA": "chartexchange.com historical",
+  "RHM": "Xetra via stoculator.com/finance.yahoo.com/stockanalysis.com",
+  "SAP": "Xetra (stoculator/stockanalysis/boerse.de) ab 2026-09-07; davor NYSE-ADR (chartexchange) mit Faktor 0.8768 in EUR umgerechnet (Mittel der Überlappung)",
+  "SYK": "chartexchange.com historical",
+  "TSLA": "chartexchange.com historical",
+  "ZBH": "chartexchange.com historical",
+  "AMZN": "stockanalysis.com / tipranks.com (Abruf 17.12.2026)",
+  "GOOGL": "stockanalysis.com / tipranks.com (Abruf 17.12.2026)",
+  "JPM": "stockanalysis.com / tipranks.com (Abruf 17.12.2026)",
+  "LLY": "stockanalysis.com / tipranks.com (Abruf 17.12.2026)",
+  "V": "stockanalysis.com / tipranks.com (Abruf 17.12.2026)",
+  "SIE": "stockanalysis.com / tipranks.com (Abruf 17.12.2026)",
+  "KEYS": "stockanalysis.com / tipranks.com (Abruf 17.12.2026)",
+  "MCK": "stockanalysis.com / tipranks.com (Abruf 17.12.2026)",
+  "ALV": "stockanalysis.com / tipranks.com (Abruf 17.12.2026)",
+  "WMB": "nur Einzelkurse: 7.12. aus Kaufkurs, 14.12. aus Altposition, 16.12. chartexchange"
+ },
+ "hinweis_migration": "Kurse vom 14.12. für AMZN, GOOGL, LLY, MCK, V, WMB, SIE, ALV aus den alten Positionen (EZB 1,0754) rekonstruiert, nur Schlusskurs. RHM 15.12. aus alter Halten-Position.",
+ "letzter_lauf": "2026-12-17T12:58:16+00:00"
+}
