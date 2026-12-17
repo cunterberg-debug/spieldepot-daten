@@ -10,12 +10,7 @@ struct ContentView: View {
                 UebersichtView()
             }
             Tab("Signale", systemImage: "light.beacon.max.fill") {
-                NavigationStack {
-                    ContentUnavailableView("Kommt in Etappe 2",
-                                           systemImage: "chart.xyaxis.line",
-                                           description: Text("Hier erscheinen die Chartsignale mit Kursverlauf und Stochastik."))
-                        .navigationTitle("Signale")
-                }
+                SignaleView()
             }
             Tab("Aktivitäten", systemImage: "list.bullet.rectangle.fill") {
                 AktivitaetenView()

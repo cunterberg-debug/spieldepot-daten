@@ -8,6 +8,11 @@ enum Format {
         x.formatted(.currency(code: "EUR").locale(de))
     }
 
+    /// Preis in Handelswährung, z. B. "327,64 $" oder "834,30 €"
+    static func preis(_ x: Double, waehrung: String) -> String {
+        x.formatted(.currency(code: waehrung).locale(de))
+    }
+
     static func prozent(_ p: Double) -> String {
         (p / 100).formatted(.percent.precision(.fractionLength(1)).sign(strategy: .always(includingZero: false)).locale(de))
     }
