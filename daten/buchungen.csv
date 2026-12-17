@@ -23,3 +23,4 @@ datum,depot,ticker,seite,stueck,kurs_eur,betrag_eur,gebuehr_eur,grund
 2026-12-08,Halten,SAP,Kauf,5.232,190.94,999,1,"Startkauf Halten-Depot (nachgeholt, Xetra-Schluss 8.12.)"
 2026-12-10,Signal,MSFT,Verkauf,2.3658,406.7342,962.25,1,"Schluss 441,51 unter 20-Tage-Tief 446,13"
 2026-12-14,Claude,ALV,Kauf,1.7648,453.3,799.98,1,"Defensive, zinsprofitierende Beimischung gegen US-Tech/KI-Klumpenrisiko; Ausführung Schluss 14.12. (453,30 €, Börse Stuttgart – Xetra-Schluss nicht abrufbar)"
+2026-12-16,Signal,AAPL,Kauf,3.2744,305.0916,998.99,1,"%K 2,1 → 4,7 über %D 3,4, Kurs über 200-Tage-Linie"

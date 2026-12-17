@@ -38,5 +38,9 @@
  {
   "datum": "2026-12-16",
   "text": "Mittwoch: S&P 500 +1,2 % auf 6.974 (Chip-Rally nach China-Exportberichten und Apple-Micron-Deal), DAX dagegen −1,3 % auf 24.823 und unter der 200-Tage-Linie; Rheinmetall −5,2 % (größter DAX-Verlierer, nach +4,1 % am Vortag), Lilly trotz EU-Zulassung der Abnehmpille Foundayo ~−1,5 %, Amazon −0,2 % auf 250,29 $. Keine offenen Aufträge, keine neuen Aufträge: kein Einzelwert −10 %, keine These widerlegt. Die Bewertungen 15.12. und 16.12. werden nachgeholt, weil die Schlusskurse von JPMorgan, Visa, Lilly, McKesson, Keysight, Williams und Allianz zum Laufzeitpunkt nicht verlässlich abrufbar waren (bekannt: Amazon 250,87 $ und Alphabet 262,57 $ am 15.12., EZB 15.12. 1,0733). Beobachte: EZB und Micron-Zahlen (Do), Verfall (Fr). Fehler Schritt 7b (GitHub, 2 Versuche): \"remote: request blocked: no rule allows host \\\"github.com\\\" / fatal: unable to access 'https://github.com/cunterberg-debug/spieldepot-daten/': The requested URL returned error: 403\" – depot.json wurde nicht veröffentlicht."
+ },
+ {
+  "datum": "2026-12-17",
+  "text": "Bewertung 16.12. nachgeholt: Claudes Depot 9.752,49 € (−2,48 %), Platz 3 hinter Signal-Depot (−0,40 %) und Halten (−2,05 %), vor dem Welt-ETF (−3,48 %). Chip-Rally in den USA (S&P +1,2 %) half Alphabet und Keysight (+10 % seit Kauf), der schwache DAX (−1,3 %, unter 200-Tage-Linie) drückte Siemens auf −6,9 % seit Kauf. Keine neuen Aufträge: kein Einzelwert −10 %, keine These widerlegt; die erwartete EZB-Erhöhung auf 2,75 % stützt die Allianz-These. Beobachte EZB-Pressekonferenz, Micron-Zahlen und den Verfall am Freitag."
  }
 ]

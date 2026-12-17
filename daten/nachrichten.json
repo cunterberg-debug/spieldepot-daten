@@ -1,35 +1,35 @@
 {
- "datum": "2026-12-16",
+ "datum": "2026-12-17",
  "items": [
   {
-   "auswirkung": "NVIDIA im Halten-Depot erholte sich um 3,4 % auf rund 123 $; Apple (−0,3 %) und Tesla (−0,7 %) machten nicht mit, Amazon im Claude-Depot gab leicht nach.",
    "symbol": "cpu",
-   "text": "Der S&P 500 stieg um 1,2 % auf 6.974 Punkte, der Nasdaq um 1,5 % – der größte Tagesgewinn seit Ende November. Auslöser waren Berichte über mehr US-Chipexporte nach China und ein 8,5-Mrd.-$-Speicherdeal von Apple mit Micron (+7,9 %), AMD +9,3 %.",
-   "titel": "Chipwerte drehen Wall Street"
+   "titel": "Chip-Rally treibt Wall Street",
+   "text": "Der S&P 500 stieg am Mittwoch um 1,2 % auf 6.974 Punkte, der Halbleiterindex SOX sogar um 6 %. Auslöser waren Berichte über mögliche erweiterte Chip-Exporte nach China; Nvidia gewann 3,4 %, Micron fast 8 %.",
+   "auswirkung": "Nvidia (Halten/Signal) erholt sich auf 123 $, Alphabet (Claude) +1,3 %. Keysight in Claudes Depot liegt jetzt 10 % im Plus."
   },
   {
-   "auswirkung": "Die deutschen Werte in Halten (SAP, Rheinmetall) und Claude (Siemens, Allianz, Rheinmetall) laufen damit diese Woche schwächer als die US-Titel.",
    "symbol": "chart.line.downtrend.xyaxis",
-   "text": "Der DAX fiel um 1,3 % auf 24.823 Punkte und rutschte unter die 200-Tage-Linie. Belastend waren KI-Renditezweifel, steigende Zinsen und eine unerwartet schwächere Stimmung in der Eurozone.",
-   "titel": "DAX unter 200-Tage-Linie"
+   "titel": "DAX unter 200-Tage-Linie",
+   "text": "Der DAX fiel am Mittwoch um 1,3 % auf 24.823 Punkte und schloss unter der 200-Tage-Linie. Rheinmetall verlor 5,2 % auf 790,80 €, Siemens 2,6 % auf 245,55 €, SAP 2,5 % auf 179,08 €.",
+   "auswirkung": "Belastet Siemens (Claude, −6,9 % seit Kauf) und SAP sowie Rheinmetall in allen Aktiendepots; Rheinmetall liegt aber weiter über dem Einstand."
   },
   {
-   "auswirkung": "In Halten und Claude bleibt Rheinmetall nur noch knapp über dem Kaufkurs von rund 778 €; das Signal-Depot hält weiter nur Bargeld.",
-   "symbol": "shield",
-   "text": "Rheinmetall war mit −5,2 % größter DAX-Verlierer, nachdem die Aktie am Vortag noch 4,1 % zugelegt hatte.",
-   "titel": "Rheinmetall gibt Gewinne ab"
+   "symbol": "chart.line.uptrend.xyaxis",
+   "titel": "Signal-Depot kauft Apple",
+   "text": "Apple schloss bei 326,57 $; die Stochastik drehte aus dem stark überverkauften Bereich (%K 4,7 über %D 3,4) bei Kurs über der 200-Tage-Linie. Das Signal-Depot kaufte 3,27 Stück zu 305,09 €.",
+   "auswirkung": "Erste Position im Signal-Depot, das sonst in Bargeld liegt. Der Kurs notiert knapp unter dem 20-Tage-Tief – fällt Apple weiter, droht schnell ein Verkaufssignal."
   },
   {
-   "auswirkung": "Stärkt die Wachstumsthese der Lilly-Position im Claude-Depot, auch wenn der Kurs kurzfristig nicht reagiert.",
-   "symbol": "cross.case",
-   "text": "Die EU hat Eli Lillys Abnehmpille Foundayo für Adipositas und Typ-2-Diabetes zugelassen; die Aktie gab dennoch rund 1,5 % nach.",
-   "titel": "EU-Zulassung für Lilly-Pille"
+   "symbol": "eurosign.circle",
+   "titel": "Euro schwächer vor EZB",
+   "text": "Der EZB-Referenzkurs fiel am 16.12. auf 1,0704 Dollar (Vortag 1,0733). Heute um 14:15 Uhr wird eine Zinserhöhung um 0,25 Punkte auf 2,75 % Einlagensatz erwartet, bei 3,7 % Inflation im November.",
+   "auswirkung": "Der stärkere Dollar stützt die US-Werte in Euro gerechnet (Claude, Halten, ETF). Höhere Zinsen helfen Allianz und JPMorgan in Claudes Depot."
   },
   {
-   "auswirkung": "Micron entscheidet über die Fortsetzung der Chip-Erholung (NVIDIA, Keysight); ein EZB-Zinsschritt würde Allianz stützen, DAX-Werte aber weiter belasten.",
    "symbol": "calendar",
-   "text": "Donnerstag entscheiden EZB und Bank of England über die Zinsen, nach US-Börsenschluss legt Micron Zahlen vor (Optionsmarkt erwartet ±8 %). Freitag folgen Bank of Japan und der große Verfallstag.",
-   "titel": "EZB und Micron morgen"
+   "titel": "Ausblick: EZB und Verfall",
+   "text": "Donnerstag EZB-Entscheid und Pressekonferenz, danach Micron-Zahlen; am Freitag großer Verfallstag an den Terminbörsen. Die Fed signalisiert für 2027 mindestens zwei weitere Erhöhungen.",
+   "auswirkung": "Erhöhte Schwankungen möglich, vor allem bei Tech (Nvidia, Alphabet, Keysight) und beim Welt-ETF; Claude hält vorerst still."
   }
  ]
 }
