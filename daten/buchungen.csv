@@ -24,3 +24,4 @@ datum,depot,ticker,seite,stueck,kurs_eur,betrag_eur,gebuehr_eur,grund
 2026-12-10,Signal,MSFT,Verkauf,2.3658,406.7342,962.25,1,"Schluss 441,51 unter 20-Tage-Tief 446,13"
 2026-12-14,Claude,ALV,Kauf,1.7648,453.3,799.98,1,"Defensive, zinsprofitierende Beimischung gegen US-Tech/KI-Klumpenrisiko; Ausführung Schluss 14.12. (453,30 €, Börse Stuttgart – Xetra-Schluss nicht abrufbar)"
 2026-12-16,Signal,AAPL,Kauf,3.2744,305.0916,998.99,1,"%K 2,1 → 4,7 über %D 3,4, Kurs über 200-Tage-Linie"
+2026-12-17,Signal,MMM,Kauf,5.8906,169.592,999,1,"%K 6,3 → 16,7 über %D 12,9, Kurs über 200-Tage-Linie"

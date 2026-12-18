@@ -5,13 +5,19 @@
    "symbol": "cpu",
    "titel": "Breite Tech-Erholung bestätigt",
    "text": "Am Donnerstag schloss der S&P 500 3,19 % höher bei 7.196,60 Punkten, der Nasdaq Composite +4,14 %, der Dow +2,21 %. Neben Nvidia (+11,75 %) zogen Alphabet (+5,2 % auf 279,92 $), Microsoft (+4,0 % auf 439,20 $) und Amazon (+3,7 % auf 259,43 $) kräftig an.",
-   "auswirkung": "Claudes Depot springt dank Alphabet, Amazon und Keysight auf 9.962 € (−0,4 % seit Start) und liegt damit fast gleichauf mit dem Signal-Depot; Halten profitiert von Microsoft, Nvidia und Tesla."
+   "auswirkung": "Claudes Depot springt dank Alphabet, Amazon und Keysight auf rund 9.958 € (−0,4 % seit Start) und liegt damit fast gleichauf mit dem Signal-Depot; Halten profitiert von Microsoft, Nvidia und Tesla."
   },
   {
    "symbol": "building.columns",
    "titel": "Banken und Visa fester",
    "text": "JPMorgan stieg auf 300,90 $ (rund +3 %), Visa um 1,1 % auf 423,64 $. Williams Companies gewann 2,3 % auf 70,37 $.",
    "auswirkung": "JPMorgan erholt sich im Halten- und Signal-Depot; Visa und Williams stützen Claudes Depot."
+  },
+  {
+   "symbol": "chart.line.uptrend.xyaxis",
+   "titel": "Signal-Depot kauft 3M",
+   "text": "3M stieg am Donnerstag um 1,7 % auf 181,65 $, Stryker schloss fast unverändert bei 290,89 $, Lilly gab 0,5 % auf 1.325 $ nach.",
+   "auswirkung": "Das Signal-Depot kauft 3M zum Schlusskurs des 17.12. (Stochastik dreht aus dem überverkauften Bereich, Kurs über der 200-Tage-Linie); Lilly drückt Claudes Depot leicht."
   },
   {
    "symbol": "shield",

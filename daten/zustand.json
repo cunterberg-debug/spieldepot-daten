@@ -3,9 +3,9 @@
   "NVDA": "2026-12-17",
   "ANT": "2026-12-16",
   "MSFT": "2026-12-17",
-  "SYK": "2026-12-16",
+  "SYK": "2026-12-17",
   "ZBH": "2026-12-17",
-  "MMM": "2026-12-16",
+  "MMM": "2026-12-17",
   "AAPL": "2026-12-17",
   "TSLA": "2026-12-17",
   "RHM": "2026-12-16",
@@ -35,5 +35,5 @@
   "WMB": "nur Einzelkurse: 7.12. aus Kaufkurs, 14.12. aus Altposition, 16.12. chartexchange"
  },
  "hinweis_migration": "Kurse vom 14.12. für AMZN, GOOGL, LLY, MCK, V, WMB, SIE, ALV aus den alten Positionen (EZB 1,0754) rekonstruiert, nur Schlusskurs. RHM 15.12. aus alter Halten-Position.",
- "letzter_lauf": "2026-12-18T06:03:21+00:00"
+ "letzter_lauf": "2026-12-18T06:05:53+00:00"
 }
