@@ -1,35 +1,29 @@
 {
- "datum": "2026-12-17",
+ "datum": "2026-12-18",
  "items": [
   {
    "symbol": "cpu",
-   "titel": "Chip-Rally treibt Wall Street",
-   "text": "Der S&P 500 schloss 3,2 % höher bei 7.196,60 Punkten, der Nasdaq Composite +4,1 %, der Dow +1.057 Punkte. Nvidia sprang um 11,75 % auf 137,77 $, AMD um 11,6 %, nach Aussagen von Handelsminister Lutnick zu Chip-Exportkontrollen für China.",
-   "auswirkung": "Rückenwind für die KI- und Tech-Werte in Halten und Signal-Depot (Nvidia, Microsoft, Apple) sowie für Alphabet, Amazon und Keysight in Claudes Depot; die US-Schlusskurse werden im nächsten Lauf nachgetragen."
+   "titel": "Breite Tech-Erholung bestätigt",
+   "text": "Am Donnerstag schloss der S&P 500 3,19 % höher bei 7.196,60 Punkten, der Nasdaq Composite +4,14 %, der Dow +2,21 %. Neben Nvidia (+11,75 %) zogen Alphabet (+5,2 % auf 279,92 $), Microsoft (+4,0 % auf 439,20 $) und Amazon (+3,7 % auf 259,43 $) kräftig an.",
+   "auswirkung": "Claudes Depot springt dank Alphabet, Amazon und Keysight auf 9.962 € (−0,4 % seit Start) und liegt damit fast gleichauf mit dem Signal-Depot; Halten profitiert von Microsoft, Nvidia und Tesla."
   },
   {
-   "symbol": "percent",
-   "titel": "EZB erhöht erneut",
-   "text": "Die EZB hat den Leitzins zum dritten Mal in diesem Jahr angehoben. Der Euro-Referenzkurs stieg auf 1,0711 Dollar (Vortag 1,0704).",
-   "auswirkung": "Höhere Zinsen stützen die Versicherungs-These hinter Allianz in Claudes Depot; der etwas stärkere Euro schmälert die Euro-Werte der US-Positionen leicht."
-  },
-  {
-   "symbol": "chart.line.uptrend.xyaxis",
-   "titel": "DAX zurück über 25.000",
-   "text": "Der DAX gewann 1,42 % auf 25.175,51 Punkte und liegt wieder über der 200-Tage-Linie. Siemens stieg 3,7 % auf 254,65 €, SAP 2,4 % auf 183,34 €; Infineon (+6,1 %) führte.",
-   "auswirkung": "Siemens erholt sich in Claudes Depot und im Halten-Depot, SAP stützt Halten- und Signal-Depot."
+   "symbol": "building.columns",
+   "titel": "Banken und Visa fester",
+   "text": "JPMorgan stieg auf 300,90 $ (rund +3 %), Visa um 1,1 % auf 423,64 $. Williams Companies gewann 2,3 % auf 70,37 $.",
+   "auswirkung": "JPMorgan erholt sich im Halten- und Signal-Depot; Visa und Williams stützen Claudes Depot."
   },
   {
    "symbol": "shield",
-   "titel": "Rheinmetall gibt nach",
-   "text": "Rheinmetall lag am Nachmittag rund 2 % im Minus bei etwa 780 bis 786 €, nach −5,2 % am Mittwoch; Berichten zufolge ging ein Raketenauftrag an Elbit.",
-   "auswirkung": "Die Rheinmetall-Position in Claudes Depot und im Halten-Depot verliert leicht; der Xetra-Schluss wird nachgetragen."
+   "titel": "Rheinmetall weiter schwächer",
+   "text": "Rheinmetall notierte am Donnerstagabend bei Lang & Schwarz bei 787,45 € (−1,5 %), nach −5,2 % am Mittwoch. Allianz lag am Abend in Stuttgart bei 454,50 € und damit über dem Vortagesschluss von 450,10 €.",
+   "auswirkung": "Rheinmetall belastet Halten, Signal-Depot und Claudes Depot leicht; die Xetra-Schlusskurse von Allianz und Rheinmetall werden nachgetragen."
   },
   {
    "symbol": "calendar",
-   "titel": "Ausblick: Verfall und Micron",
-   "text": "Micron fiel nachbörslich trotz Rekordquartal auf rund 810 $. Am Freitag steht der große Verfall an.",
-   "auswirkung": "Erhöhte Schwankungen bei Chipwerten möglich; Signal-Depot prüft Apple nach Kurs unter 20-Tage-Tief, Johnson & Johnson zeigt ein Kaufsignal (nur beobachtet)."
+   "titel": "Ausblick: großer Verfall",
+   "text": "Heute ist großer Verfall an den Terminbörsen, was die Kurse zum Handelsschluss schwanken lassen kann. Danach dünnt der Handel vor Weihnachten aus; Xetra ist am 24. und 25.12. geschlossen, die US-Börsen am 25.12.",
+   "auswirkung": "Kurzfristig sind größere Ausschläge möglich; Claude hält ohne neue Aufträge an seinen Thesen fest und prüft das Depot am Sonntag."
   }
  ]
 }
