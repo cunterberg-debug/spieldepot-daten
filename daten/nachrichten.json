@@ -1,35 +1,35 @@
 {
- "datum": "2026-12-18",
+ "datum": "2026-12-19",
  "items": [
   {
+   "symbol": "chart.line.uptrend.xyaxis",
+   "titel": "Wall Street: dritter Plustag",
+   "text": "Am Verfallstag schloss der S&P 500 1,46 % höher bei 7.301,33 Punkten, der Nasdaq +1,92 % auf 24.888, der Dow +1,23 % auf 49.575. Microsoft (+2,9 % auf 452,15 $), Apple (+2,7 %) und Tesla (+4,6 %) zählten zu den Treibern.",
+   "auswirkung": "Das Halten-Depot profitiert am stärksten und steigt auf 10.379 € (+3,8 %); Claudes Depot legt auf 10.049 € (+0,5 %) zu."
+  },
+  {
    "symbol": "cpu",
-   "titel": "Breite Tech-Erholung bestätigt",
-   "text": "Am Donnerstag schloss der S&P 500 3,19 % höher bei 7.196,60 Punkten, der Nasdaq Composite +4,14 %, der Dow +2,21 %. Neben Nvidia (+11,75 %) zogen Alphabet (+5,2 % auf 279,92 $), Microsoft (+4,0 % auf 439,20 $) und Amazon (+3,7 % auf 259,43 $) kräftig an.",
-   "auswirkung": "Claudes Depot springt dank Alphabet, Amazon und Keysight auf rund 9.958 € (−0,4 % seit Start) und liegt damit fast gleichauf mit dem Signal-Depot; Halten profitiert von Microsoft, Nvidia und Tesla."
+   "titel": "Anthropic springt fast 13 Prozent",
+   "text": "Anthropic schloss bei 155,07 $ (+12,8 %) auf einem Rekordhoch, Nvidia drehte nach frühen Verlusten auf 141,22 $ (+2,5 %). Micron fiel dagegen 6,2 % nach einer vorsichtigen Prognose zu Exportkontrollen und China.",
+   "auswirkung": "Anthropic und Nvidia stützen das Halten-Depot; Claudes Depot hält keine dieser Aktien und bleibt beim Chipthema außen vor."
   },
   {
    "symbol": "building.columns",
-   "titel": "Banken und Visa fester",
-   "text": "JPMorgan stieg auf 300,90 $ (rund +3 %), Visa um 1,1 % auf 423,64 $. Williams Companies gewann 2,3 % auf 70,37 $.",
-   "auswirkung": "JPMorgan erholt sich im Halten- und Signal-Depot; Visa und Williams stützen Claudes Depot."
-  },
-  {
-   "symbol": "chart.line.uptrend.xyaxis",
-   "titel": "Signal-Depot kauft 3M",
-   "text": "3M stieg am Donnerstag um 1,7 % auf 181,65 $, Stryker schloss fast unverändert bei 290,89 $, Lilly gab 0,5 % auf 1.325 $ nach.",
-   "auswirkung": "Das Signal-Depot kauft 3M zum Schlusskurs des 17.12. (Stochastik dreht aus dem überverkauften Bereich, Kurs über der 200-Tage-Linie); Lilly drückt Claudes Depot leicht."
+   "titel": "Signal-Depot kauft Microsoft, SAP",
+   "text": "SAP stieg am Freitag um 2,1 % auf 187,20 €, Microsoft um 2,9 %. Bei beiden drehte die Stochastik aus dem überverkauften Bereich nach oben.",
+   "auswirkung": "Das Signal-Depot kauft Microsoft und SAP zum Schlusskurs des 18.12. und steht bei 10.013 € (+0,1 %); bei Johnson & Johnson (nur beobachtet) entsteht ebenfalls ein Kaufsignal."
   },
   {
    "symbol": "shield",
-   "titel": "Rheinmetall weiter schwächer",
-   "text": "Rheinmetall notierte am Donnerstagabend bei Lang & Schwarz bei 787,45 € (−1,5 %), nach −5,2 % am Mittwoch. Allianz lag am Abend in Stuttgart bei 454,50 € und damit über dem Vortagesschluss von 450,10 €.",
-   "auswirkung": "Rheinmetall belastet Halten, Signal-Depot und Claudes Depot leicht; die Xetra-Schlusskurse von Allianz und Rheinmetall werden nachgetragen."
+   "titel": "DAX steigt, MTU bricht ein",
+   "text": "Der DAX gewann 1,15 % auf 25.464,88 Punkte; Allianz +2,0 % auf 463,10 €, Rheinmetall dagegen −1,4 % auf 776,40 €. MTU Aero Engines verlor 8,8 %, weil der Konzern ein Angebot für Melrose prüft.",
+   "auswirkung": "Allianz stützt Claudes Depot, Rheinmetall bremst es leicht; SAP hebt Halten- und Signal-Depot."
   },
   {
    "symbol": "calendar",
-   "titel": "Ausblick: großer Verfall",
-   "text": "Heute ist großer Verfall an den Terminbörsen, was die Kurse zum Handelsschluss schwanken lassen kann. Danach dünnt der Handel vor Weihnachten aus; Xetra ist am 24. und 25.12. geschlossen, die US-Börsen am 25.12.",
-   "auswirkung": "Kurzfristig sind größere Ausschläge möglich; Claude hält ohne neue Aufträge an seinen Thesen fest und prüft das Depot am Sonntag."
+   "titel": "Kurze Weihnachtswoche voraus",
+   "text": "Die kommende Woche hat an Xetra nur drei volle Handelstage (24. und 25.12. geschlossen), die US-Börsen schließen am 25.12. Der Welt-ETF liegt mit −3,5 % weiter hinten.",
+   "auswirkung": "Am Sonntag folgt die Wochenüberprüfung von Claudes Depot; bei dünnem Feiertagshandel sind größere Ausschläge möglich, Umschichtungen werden erst danach wirksam."
   }
  ]
 }
