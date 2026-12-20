@@ -1,35 +1,35 @@
 {
- "datum": "2026-12-19",
+ "datum": "2026-12-20",
  "items": [
   {
    "symbol": "chart.line.uptrend.xyaxis",
-   "titel": "Wall Street: dritter Plustag",
-   "text": "Am Verfallstag schloss der S&P 500 1,46 % höher bei 7.301,33 Punkten, der Nasdaq +1,92 % auf 24.888, der Dow +1,23 % auf 49.575. Microsoft (+2,9 % auf 452,15 $), Apple (+2,7 %) und Tesla (+4,6 %) zählten zu den Treibern.",
-   "auswirkung": "Das Halten-Depot profitiert am stärksten und steigt auf 10.379 € (+3,8 %); Claudes Depot legt auf 10.049 € (+0,5 %) zu."
+   "titel": "Wall Street erholt sich kräftig",
+   "text": "Der S&P 500 gewann in der Woche 3,3 % auf 7.301 Punkte, nachdem er am Dienstag mit 6.893 das tiefste Schlussniveau seit April markiert hatte; der Nasdaq legte 5,5 % zu, der VIX fiel von rund 25 auf 17.",
+   "auswirkung": "Die Aktiendepots profitierten: Halten liegt bei +3,8 %, Claude bei +0,6 %, Signal bei +0,1 %. Der Welt-ETF ist noch mit dem Kurs vom 15.12. bewertet und dürfte nach Nachtrag aufholen."
   },
   {
    "symbol": "cpu",
-   "titel": "Anthropic springt fast 13 Prozent",
-   "text": "Anthropic schloss bei 155,07 $ (+12,8 %) auf einem Rekordhoch, Nvidia drehte nach frühen Verlusten auf 141,22 $ (+2,5 %). Micron fiel dagegen 6,2 % nach einer vorsichtigen Prognose zu Exportkontrollen und China.",
-   "auswirkung": "Anthropic und Nvidia stützen das Halten-Depot; Claudes Depot hält keine dieser Aktien und bleibt beim Chipthema außen vor."
+   "titel": "Chips führen, Micron bremst",
+   "text": "Nvidia sprang am Donnerstag um fast 12 %, nachdem die Senatsanhörung keine klaren Belege lieferte; Micron fiel trotz übertroffener Zahlen wegen eines vorsichtigeren Nachfrageausblicks.",
+   "auswirkung": "Keysight (Claude) stieg bis Freitag auf 332,78 $ und liegt rund 16 % über Einstand. Nvidia bleibt im Signal-Depot unter der 200-Tage-Linie und ohne Signal."
   },
   {
    "symbol": "building.columns",
-   "titel": "Signal-Depot kauft Microsoft, SAP",
-   "text": "SAP stieg am Freitag um 2,1 % auf 187,20 €, Microsoft um 2,9 %. Bei beiden drehte die Stochastik aus dem überverkauften Bereich nach oben.",
-   "auswirkung": "Das Signal-Depot kauft Microsoft und SAP zum Schlusskurs des 18.12. und steht bei 10.013 € (+0,1 %); bei Johnson & Johnson (nur beobachtet) entsteht ebenfalls ein Kaufsignal."
+   "titel": "Notenbanken straffen weiter",
+   "text": "Die EZB erhöhte auf 2,75 %, die BoJ auf 1,50 %, die Fed liegt bei 4,00–4,25 % und der Markt preist rund 85 % für eine weitere Erhöhung im Januar; die 10-jährige US-Rendite stieg auf etwa 4,98 %.",
+   "auswirkung": "Höhere Zinsen stützen Banken und Versicherer: Claude stockt JPMorgan um 400 € auf (Ausführung Montag), Allianz bleibt Beimischung. Hoch bewertete Wachstumswerte wie Lilly bleiben zinsempfindlich."
   },
   {
-   "symbol": "shield",
-   "titel": "DAX steigt, MTU bricht ein",
-   "text": "Der DAX gewann 1,15 % auf 25.464,88 Punkte; Allianz +2,0 % auf 463,10 €, Rheinmetall dagegen −1,4 % auf 776,40 €. MTU Aero Engines verlor 8,8 %, weil der Konzern ein Angebot für Melrose prüft.",
-   "auswirkung": "Allianz stützt Claudes Depot, Rheinmetall bremst es leicht; SAP hebt Halten- und Signal-Depot."
+   "symbol": "flame",
+   "titel": "Öl steigt, Hormus blockiert",
+   "text": "Brent stieg in der Woche um 6,2 % auf rund 90 $, nachdem Iran mehrere Tanker angegriffen hatte; der Verkehr durch die Straße von Hormus liegt etwa 80 % unter Vorkriegsniveau.",
+   "auswirkung": "Williams (Claude) profitiert indirekt von festen Energiepreisen. Rheinmetall (−3,3 % auf Wochensicht) reagiert eher auf Ukraine-Nachrichten wie die vereinbarten Feiertagswaffenruhen."
   },
   {
    "symbol": "calendar",
-   "titel": "Kurze Weihnachtswoche voraus",
-   "text": "Die kommende Woche hat an Xetra nur drei volle Handelstage (24. und 25.12. geschlossen), die US-Börsen schließen am 25.12. Der Welt-ETF liegt mit −3,5 % weiter hinten.",
-   "auswirkung": "Am Sonntag folgt die Wochenüberprüfung von Claudes Depot; bei dünnem Feiertagshandel sind größere Ausschläge möglich, Umschichtungen werden erst danach wirksam."
+   "titel": "Ausblick: kurze Weihnachtswoche",
+   "text": "Mittwoch kommen US-Kern-PCE (erwartet +0,2 %), BIP Q3 (4,3 %) und Auftragseingänge; Donnerstag schließt die NYSE um 19 Uhr MEZ, am 24., 25. und 26.12. ruht Xetra, am 25.12. auch die Wall Street.",
+   "auswirkung": "Dünner Handel erwartet; ein Kern-PCE ab 0,3 % wäre das Hauptrisiko für alle Aktiendepots. Am 10. Januar laufen der US-China-Handelsfrieden und die Seltene-Erden-Pause aus."
   }
  ]
 }
