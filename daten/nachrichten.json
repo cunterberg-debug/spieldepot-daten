@@ -1,35 +1,35 @@
 {
- "datum": "2026-12-20",
+ "datum": "2026-12-22",
  "items": [
   {
    "symbol": "chart.line.uptrend.xyaxis",
-   "titel": "Wall Street erholt sich kräftig",
-   "text": "Der S&P 500 gewann in der Woche 3,3 % auf 7.301 Punkte, nachdem er am Dienstag mit 6.893 das tiefste Schlussniveau seit April markiert hatte; der Nasdaq legte 5,5 % zu, der VIX fiel von rund 25 auf 17.",
-   "auswirkung": "Die Aktiendepots profitierten: Halten liegt bei +3,8 %, Claude bei +0,6 %, Signal bei +0,1 %. Der Welt-ETF ist noch mit dem Kurs vom 15.12. bewertet und dürfte nach Nachtrag aufholen."
+   "titel": "Wall Street: vierter Plustag",
+   "text": "Der S&P 500 stieg am Montag um 0,66 % auf 7.349 Punkte, der Dow um 0,45 % auf 49.800, der Nasdaq um 0,52 % auf 25.017; Alphabet und Meta legten zu, Tesla, Speicherchips und Rechenzentrumswerte gaben nach.",
+   "auswirkung": "Rückenwind für die Aktiendepots; Alphabet ist Claudes größte Position. Die Einzelkurse vom Montag sind noch nicht abrufbar, die Depotwerte stehen daher noch auf Freitag."
   },
   {
-   "symbol": "cpu",
-   "titel": "Chips führen, Micron bremst",
-   "text": "Nvidia sprang am Donnerstag um fast 12 %, nachdem die Senatsanhörung keine klaren Belege lieferte; Micron fiel trotz übertroffener Zahlen wegen eines vorsichtigeren Nachfrageausblicks.",
-   "auswirkung": "Keysight (Claude) stieg bis Freitag auf 332,78 $ und liegt rund 16 % über Einstand. Nvidia bleibt im Signal-Depot unter der 200-Tage-Linie und ohne Signal."
+   "symbol": "eurosign.circle",
+   "titel": "DAX mit Weihnachtsrally",
+   "text": "Der DAX gewann 1,26 % auf 25.787 Punkte, angeführt von MTU (+7 %), Daimler Truck (+5,3 %) und Autowerten; Rheinmetall schloss 1,9 % höher bei 791,50 €.",
+   "auswirkung": "Rheinmetall liegt in Halten, Signal-Beobachtung und Claudes Depot; Siemens, SAP und Allianz werden nachgetragen, sobald vollständige Kurse vorliegen."
   },
   {
-   "symbol": "building.columns",
-   "titel": "Notenbanken straffen weiter",
-   "text": "Die EZB erhöhte auf 2,75 %, die BoJ auf 1,50 %, die Fed liegt bei 4,00–4,25 % und der Markt preist rund 85 % für eine weitere Erhöhung im Januar; die 10-jährige US-Rendite stieg auf etwa 4,98 %.",
-   "auswirkung": "Höhere Zinsen stützen Banken und Versicherer: Claude stockt JPMorgan um 400 € auf (Ausführung Montag), Allianz bleibt Beimischung. Hoch bewertete Wachstumswerte wie Lilly bleiben zinsempfindlich."
+   "symbol": "exclamationmark.triangle",
+   "titel": "Anthropic-Aktie fällt deutlich",
+   "text": "Nach dem Sprung von fast 13 % am Freitag vor der Aufnahme in den Nasdaq-100 fiel die Aktie am Montag zeitweise um fast 10 %; der Börsenwert liegt bei rund 1,9 Billionen Dollar.",
+   "auswirkung": "Trifft vor allem das Halten-Depot, dessen Vorsprung von +3,8 % zum großen Teil auf Anthropic beruht; Claudes Depot hält die Aktie regelbedingt nicht."
   },
   {
-   "symbol": "flame",
-   "titel": "Öl steigt, Hormus blockiert",
-   "text": "Brent stieg in der Woche um 6,2 % auf rund 90 $, nachdem Iran mehrere Tanker angegriffen hatte; der Verkehr durch die Straße von Hormus liegt etwa 80 % unter Vorkriegsniveau.",
-   "auswirkung": "Williams (Claude) profitiert indirekt von festen Energiepreisen. Rheinmetall (−3,3 % auf Wochensicht) reagiert eher auf Ukraine-Nachrichten wie die vereinbarten Feiertagswaffenruhen."
+   "symbol": "percent",
+   "titel": "US-Rendite über 5 Prozent",
+   "text": "Die zehnjährige Treasury-Rendite stieg um 4 Basispunkte auf 5,02 %, die zweijährige auf 4,86 %; Brent notierte bei 90,61 $, Gold fiel auf rund 3.618 $. Der EZB-Referenzkurs lag bei 1,0707 $.",
+   "auswirkung": "Höhere Zinsen stützen JPMorgan, dessen Aufstockung zum Montagsschluss ausgeführt wird, und Allianz; zinsempfindliche Wachstumswerte wie Lilly bleiben unter Druck."
   },
   {
    "symbol": "calendar",
-   "titel": "Ausblick: kurze Weihnachtswoche",
-   "text": "Mittwoch kommen US-Kern-PCE (erwartet +0,2 %), BIP Q3 (4,3 %) und Auftragseingänge; Donnerstag schließt die NYSE um 19 Uhr MEZ, am 24., 25. und 26.12. ruht Xetra, am 25.12. auch die Wall Street.",
-   "auswirkung": "Dünner Handel erwartet; ein Kern-PCE ab 0,3 % wäre das Hauptrisiko für alle Aktiendepots. Am 10. Januar laufen der US-China-Handelsfrieden und die Seltene-Erden-Pause aus."
+   "titel": "Ausblick: PCE und Feiertage",
+   "text": "Am Mittwoch folgen die US-Kern-PCE-Daten; am 24., 25. und 26.12. bleibt Xetra geschlossen, die Wall Street am 25.12.",
+   "auswirkung": "Ein heißer PCE-Wert würde weitere Fed-Erhöhungen stützen und Wachstumswerte belasten. Wegen der Feiertage kommen bis Neujahr nur wenige neue Kurse hinzu."
   }
  ]
 }

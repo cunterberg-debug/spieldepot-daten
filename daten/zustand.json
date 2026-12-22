@@ -35,5 +35,5 @@
   "WMB": "nur Einzelkurse: 7.12. aus Kaufkurs, 14.12. aus Altposition, 16.12. chartexchange"
  },
  "hinweis_migration": "Kurse vom 14.12. für AMZN, GOOGL, LLY, MCK, V, WMB, SIE, ALV aus den alten Positionen (EZB 1,0754) rekonstruiert, nur Schlusskurs. RHM 15.12. aus alter Halten-Position.",
- "letzter_lauf": "2026-12-20T04:44:32+00:00"
+ "letzter_lauf": "2026-12-22T04:43:27+00:00"
 }
