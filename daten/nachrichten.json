@@ -5,13 +5,13 @@
    "symbol": "chart.line.uptrend.xyaxis",
    "titel": "Wall Street: vierter Plustag",
    "text": "Der S&P 500 stieg am Montag um 0,66 % auf 7.349 Punkte, der Dow um 0,45 % auf 49.800, der Nasdaq um 0,52 % auf 25.017; Alphabet und Meta legten zu, Tesla, Speicherchips und Rechenzentrumswerte gaben nach.",
-   "auswirkung": "Rückenwind für die Aktiendepots; Alphabet ist Claudes größte Position. Die Einzelkurse vom Montag sind noch nicht abrufbar, die Depotwerte stehen daher noch auf Freitag."
+   "auswirkung": "Claudes Depot steigt auf 10.161 € (+1,6 %), u. a. dank Alphabet (290,16 $) und Amazon; Halten gibt mit Anthropic (148,50 $, −4,2 %) leicht nach auf +3,7 %, Signal steht bei +0,5 %."
   },
   {
    "symbol": "eurosign.circle",
    "titel": "DAX mit Weihnachtsrally",
    "text": "Der DAX gewann 1,26 % auf 25.787 Punkte, angeführt von MTU (+7 %), Daimler Truck (+5,3 %) und Autowerten; Rheinmetall schloss 1,9 % höher bei 791,50 €.",
-   "auswirkung": "Rheinmetall liegt in Halten, Signal-Beobachtung und Claudes Depot; Siemens, SAP und Allianz werden nachgetragen, sobald vollständige Kurse vorliegen."
+   "auswirkung": "Rheinmetall (Halten, Signal-Liste, Claude) und SAP (+1,6 %, Signal) legten zu, Allianz schloss bei 467,30 €; Siemens bei 257,95 €. Der Welt-ETF bleibt ohne aktuellen Euro-Kurs."
   },
   {
    "symbol": "exclamationmark.triangle",

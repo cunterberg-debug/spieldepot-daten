@@ -139,8 +139,9 @@
   "waehrung": "USD",
   "boerse": "NYSE",
   "seite": "Kauf",
-  "status": "offen",
+  "status": "ausgeführt",
   "these": "Wochenüberprüfung: Aufstockung – Fed preist ~85 % für weitere Erhöhung im Januar ein, 10J-Rendite ~5 % stützt Zinsüberschuss; Banken nach Rekord-Verlustserie (12 Tage) überverkauft. Bargeld sinkt auf ~3 %.",
-  "betrag_eur": 400.0
+  "betrag_eur": 400.0,
+  "ausgefuehrt_am": "2026-12-21"
  }
 ]

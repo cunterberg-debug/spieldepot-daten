@@ -27,3 +27,4 @@ datum,depot,ticker,seite,stueck,kurs_eur,betrag_eur,gebuehr_eur,grund
 2026-12-17,Signal,MMM,Kauf,5.8906,169.592,999,1,"%K 6,3 → 16,7 über %D 12,9, Kurs über 200-Tage-Linie"
 2026-12-18,Signal,MSFT,Kauf,2.2732,422.4122,960.23,1,"%K 10,7 → 27,2 über %D 13,3, Kurs über 200-Tage-Linie"
 2026-12-18,Signal,SAP,Kauf,5.3365,187.2,998.99,1,"%K 14,8 → 25,8 über %D 17,8, Kurs über 200-Tage-Linie"
+2026-12-21,Claude,JPM,Kauf,1.3999,285.729,399.99,1,"Wochenüberprüfung: Aufstockung – Fed preist ~85 % für weitere Erhöhung im Januar ein, 10J-Rendite ~5 % stützt Zinsüberschuss; Banken nach Rekord-Verlustserie (12 Tage) überverkauft. Bargeld sinkt auf ~3 %."
