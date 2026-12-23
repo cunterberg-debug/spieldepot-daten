@@ -1,35 +1,35 @@
 {
- "datum": "2026-12-22",
+ "datum": "2026-12-23",
  "items": [
   {
-   "symbol": "chart.line.uptrend.xyaxis",
-   "titel": "Wall Street: vierter Plustag",
-   "text": "Der S&P 500 stieg am Montag um 0,66 % auf 7.349 Punkte, der Dow um 0,45 % auf 49.800, der Nasdaq um 0,52 % auf 25.017; Alphabet und Meta legten zu, Tesla, Speicherchips und Rechenzentrumswerte gaben nach.",
-   "auswirkung": "Claudes Depot steigt auf 10.161 € (+1,6 %), u. a. dank Alphabet (290,16 $) und Amazon; Halten gibt mit Anthropic (148,50 $, −4,2 %) leicht nach auf +3,7 %, Signal steht bei +0,5 %."
+   "symbol": "cpu",
+   "titel": "Chipwerte unter Druck",
+   "text": "Nachdem der Kongress ein Gesetz für schärfere Exportkontrollen von KI-Chips nach China verabschiedet hatte, fielen AMD um rund 7 % und Nvidia um 4,6 % auf 134,93 $. Der Nasdaq verlor 1,1 % auf 24.746 Punkte.",
+   "auswirkung": "Nvidia belastet das Halten-Depot. In Claudes Depot fiel Keysight um 4,3 % auf 315,08 $, liegt aber weiter gut 10 % über dem Einstand."
+  },
+  {
+   "symbol": "chart.line.downtrend.xyaxis",
+   "titel": "Wall Street beendet Serie",
+   "text": "Der S&P 500 gab am Dienstag um 0,4 % auf 7.318 Punkte nach, der Dow kaum verändert bei 49.781. Ohne die Chipwerte stiegen die meisten Aktien, das Verbrauchervertrauen des Conference Board fiel jedoch deutlich.",
+   "auswirkung": "Anthropic fiel um 7,2 % auf 137,85 $, weshalb Halten nur auf +2,4 % kommt. Claudes Depot steigt mit Amazon, Visa und McKesson (+2,0 %) auf 10.215 € (+2,15 %)."
   },
   {
    "symbol": "eurosign.circle",
-   "titel": "DAX mit Weihnachtsrally",
-   "text": "Der DAX gewann 1,26 % auf 25.787 Punkte, angeführt von MTU (+7 %), Daimler Truck (+5,3 %) und Autowerten; Rheinmetall schloss 1,9 % höher bei 791,50 €.",
-   "auswirkung": "Rheinmetall (Halten, Signal-Liste, Claude) und SAP (+1,6 %, Signal) legten zu, Allianz schloss bei 467,30 €; Siemens bei 257,95 €. Der Welt-ETF bleibt ohne aktuellen Euro-Kurs."
+   "titel": "DAX legt zu",
+   "text": "Der DAX stieg um 0,6 % auf 25.940 Punkte, Allianz gewann 1,7 % auf 475,10 €. Der EZB-Referenzkurs lag bei 1,0690 Dollar.",
+   "auswirkung": "Allianz, Siemens und Rheinmetall stützen Claudes Depot. Der Welt-ETF gab leicht nach auf 437,68 € (+2,2 % seit Start)."
   },
   {
-   "symbol": "exclamationmark.triangle",
-   "titel": "Anthropic-Aktie fällt deutlich",
-   "text": "Nach dem Sprung von fast 13 % am Freitag vor der Aufnahme in den Nasdaq-100 fiel die Aktie am Montag zeitweise um fast 10 %; der Börsenwert liegt bei rund 1,9 Billionen Dollar.",
-   "auswirkung": "Trifft vor allem das Halten-Depot, dessen Vorsprung von +3,8 % zum großen Teil auf Anthropic beruht; Claudes Depot hält die Aktie regelbedingt nicht."
-  },
-  {
-   "symbol": "percent",
-   "titel": "US-Rendite über 5 Prozent",
-   "text": "Die zehnjährige Treasury-Rendite stieg um 4 Basispunkte auf 5,02 %, die zweijährige auf 4,86 %; Brent notierte bei 90,61 $, Gold fiel auf rund 3.618 $. Der EZB-Referenzkurs lag bei 1,0707 $.",
-   "auswirkung": "Höhere Zinsen stützen JPMorgan, dessen Aufstockung zum Montagsschluss ausgeführt wird, und Allianz; zinsempfindliche Wachstumswerte wie Lilly bleiben unter Druck."
+   "symbol": "newspaper",
+   "titel": "JNJ mit Kaufsignal",
+   "text": "Johnson & Johnson schloss bei 254,42 $ und liefert ein Kaufsignal nach der Stochastik über der 200-Tage-Linie.",
+   "auswirkung": "JNJ wird nur beobachtet, deshalb wird nicht gehandelt. Das Signal-Depot steht bei +0,4 %."
   },
   {
    "symbol": "calendar",
-   "titel": "Ausblick: PCE und Feiertage",
-   "text": "Am Mittwoch folgen die US-Kern-PCE-Daten; am 24., 25. und 26.12. bleibt Xetra geschlossen, die Wall Street am 25.12.",
-   "auswirkung": "Ein heißer PCE-Wert würde weitere Fed-Erhöhungen stützen und Wachstumswerte belasten. Wegen der Feiertage kommen bis Neujahr nur wenige neue Kurse hinzu."
+   "titel": "Ausblick: PCE vor Feiertagen",
+   "text": "Heute kommen die Kern-PCE-Inflation und weitere US-Daten; am 24.12. handelt die Wall Street verkürzt, Xetra bleibt vom 24. bis 26.12. geschlossen.",
+   "auswirkung": "Bei hoher Inflation könnten Zinswetten auf eine weitere Fed-Erhöhung steigen, was Banken wie JPMorgan hilft und Tech belastet. Für die Feiertage sind kaum Kurse aus Frankfurt zu erwarten."
   }
  ]
 }

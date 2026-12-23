@@ -1,15 +1,15 @@
 {
  "signal_bis": {
-  "NVDA": "2026-12-21",
-  "ANT": "2026-12-21",
-  "MSFT": "2026-12-21",
-  "SYK": "2026-12-21",
-  "ZBH": "2026-12-21",
-  "MMM": "2026-12-21",
-  "AAPL": "2026-12-21",
-  "TSLA": "2026-12-21",
-  "RHM": "2026-12-21",
-  "SAP": "2026-12-21"
+  "NVDA": "2026-12-22",
+  "ANT": "2026-12-22",
+  "MSFT": "2026-12-22",
+  "SYK": "2026-12-22",
+  "ZBH": "2026-12-22",
+  "MMM": "2026-12-22",
+  "AAPL": "2026-12-22",
+  "TSLA": "2026-12-22",
+  "RHM": "2026-12-22",
+  "SAP": "2026-12-22"
  },
  "kursquellen": {
   "AAPL": "chartexchange.com historical",
@@ -35,5 +35,5 @@
   "WMB": "nur Einzelkurse: 7.12. aus Kaufkurs, 14.12. aus Altposition, 16.12. chartexchange"
  },
  "hinweis_migration": "Kurse vom 14.12. für AMZN, GOOGL, LLY, MCK, V, WMB, SIE, ALV aus den alten Positionen (EZB 1,0754) rekonstruiert, nur Schlusskurs. RHM 15.12. aus alter Halten-Position.",
- "letzter_lauf": "2026-12-22T08:45:58+00:00"
+ "letzter_lauf": "2026-12-23T04:44:11+00:00"
 }
