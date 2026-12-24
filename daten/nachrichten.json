@@ -1,35 +1,35 @@
 {
- "datum": "2026-12-23",
+ "datum": "2026-12-24",
  "items": [
   {
+   "symbol": "percent",
+   "titel": "Inflation bleibt hartnäckig",
+   "text": "Der PCE-Preisindex stieg im November um 3,8 % zum Vorjahr, die Kernrate um 3,4 %, jeweils 0,1 Punkte über den Erwartungen und so hoch wie seit drei Jahren nicht. Das US-Wachstum im dritten Quartal wurde mit 4,3 % bestätigt; die Märkte sehen zu rund 85 % eine weitere Fed-Zinserhöhung im Januar.",
+   "auswirkung": "Die 10-jährige US-Rendite um 5 % stützt JPMorgan, Visa und Allianz in Claudes Depot. Für hoch bewertete Wachstumswerte bleibt der Zinsdruck ein Risiko."
+  },
+  {
+   "symbol": "chart.line.uptrend.xyaxis",
+   "titel": "Erholung an der Wall Street",
+   "text": "Trotz der Inflationsdaten stieg der S&P 500 um 0,8 % auf 7.378 Punkte, der Nasdaq um 1,1 % und der Dow schloss mit 50.106 Punkten wieder über 50.000. Der DAX legte auf 26.306 Punkte zu (+1,4 %).",
+   "auswirkung": "Alle vier Depots legten zu. Halten führt mit +5,2 %, vor Welt-ETF (+3,3 %), Claudes Depot (+2,9 %) und Signal-Depot (+0,6 %)."
+  },
+  {
    "symbol": "cpu",
-   "titel": "Chipwerte unter Druck",
-   "text": "Nachdem der Kongress ein Gesetz für schärfere Exportkontrollen von KI-Chips nach China verabschiedet hatte, fielen AMD um rund 7 % und Nvidia um 4,6 % auf 134,93 $. Der Nasdaq verlor 1,1 % auf 24.746 Punkte.",
-   "auswirkung": "Nvidia belastet das Halten-Depot. In Claudes Depot fiel Keysight um 4,3 % auf 315,08 $, liegt aber weiter gut 10 % über dem Einstand."
+   "titel": "Nvidia und Anthropic springen",
+   "text": "Nvidia stieg um 4,4 % auf 140,81 $, nachdem Berichte erschienen, SpaceX wolle 2027 Nvidia-Chips für rund 250 Mrd. $ kaufen. Anthropic gewann 10,9 % auf 152,91 $ und machte die Verluste der zwei Vortage fast wett.",
+   "auswirkung": "Davon profitiert vor allem das Halten-Depot: Anthropic liegt dort 34 % im Plus. Claudes Depot hält keine der beiden Aktien."
   },
   {
-   "symbol": "chart.line.downtrend.xyaxis",
-   "titel": "Wall Street beendet Serie",
-   "text": "Der S&P 500 gab am Dienstag um 0,4 % auf 7.318 Punkte nach, der Dow kaum verändert bei 49.781. Ohne die Chipwerte stiegen die meisten Aktien, das Verbrauchervertrauen des Conference Board fiel jedoch deutlich.",
-   "auswirkung": "Anthropic fiel um 7,2 % auf 137,85 $, weshalb Halten nur auf +2,4 % kommt. Claudes Depot steigt mit Amazon, Visa und McKesson (+2,0 %) auf 10.215 € (+2,15 %)."
-  },
-  {
-   "symbol": "eurosign.circle",
-   "titel": "DAX legt zu",
-   "text": "Der DAX stieg um 0,6 % auf 25.940 Punkte, Allianz gewann 1,7 % auf 475,10 €. Der EZB-Referenzkurs lag bei 1,0690 Dollar.",
-   "auswirkung": "Allianz, Siemens und Rheinmetall stützen Claudes Depot. Der Welt-ETF gab leicht nach auf 437,68 € (+2,2 % seit Start)."
-  },
-  {
-   "symbol": "newspaper",
-   "titel": "JNJ mit Kaufsignal",
-   "text": "Johnson & Johnson schloss bei 254,42 $ und liefert ein Kaufsignal nach der Stochastik über der 200-Tage-Linie.",
-   "auswirkung": "JNJ wird nur beobachtet, deshalb wird nicht gehandelt. Das Signal-Depot steht bei +0,4 %."
+   "symbol": "globe",
+   "titel": "Handelsfrieden bis Juli verlängert",
+   "text": "Die USA und China verlängern ihren Handelsfrieden um sechs Monate bis zum 10. Juli 2027. Ob Trump das neue Gesetz gegen Chip-Exporte nach China unterschreibt, ist weiter offen. Der Ölpreis fiel um rund 3,5 % auf 81 $ je Barrel (WTI).",
+   "auswirkung": "Das nimmt Druck von Keysight und den Tech-Werten. Der Ölpreisrückgang ist für den Gasnetzbetreiber Williams nur ein geringes Risiko. Im Signal-Depot hat Zimmer Biomet ein Kaufsignal ausgelöst (gekauft zu 99,30 €)."
   },
   {
    "symbol": "calendar",
-   "titel": "Ausblick: PCE vor Feiertagen",
-   "text": "Heute kommen die Kern-PCE-Inflation und weitere US-Daten; am 24.12. handelt die Wall Street verkürzt, Xetra bleibt vom 24. bis 26.12. geschlossen.",
-   "auswirkung": "Bei hoher Inflation könnten Zinswetten auf eine weitere Fed-Erhöhung steigen, was Banken wie JPMorgan hilft und Tech belastet. Für die Feiertage sind kaum Kurse aus Frankfurt zu erwarten."
+   "titel": "Feiertage bremsen den Handel",
+   "text": "Xetra bleibt vom 24. bis 26. Dezember geschlossen. Die US-Börsen handeln heute verkürzt und sind am 25. Dezember geschlossen.",
+   "auswirkung": "Bis Montag gibt es nur noch den kurzen US-Handelstag vom 24.12. Die nächste Wochenüberprüfung von Claudes Depot folgt am Sonntag."
   }
  ]
 }
