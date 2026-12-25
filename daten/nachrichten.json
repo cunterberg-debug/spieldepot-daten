@@ -1,35 +1,35 @@
 {
- "datum": "2026-12-24",
+ "datum": "2026-12-25",
  "items": [
   {
-   "symbol": "percent",
-   "titel": "Inflation bleibt hartnäckig",
-   "text": "Der PCE-Preisindex stieg im November um 3,8 % zum Vorjahr, die Kernrate um 3,4 %, jeweils 0,1 Punkte über den Erwartungen und so hoch wie seit drei Jahren nicht. Das US-Wachstum im dritten Quartal wurde mit 4,3 % bestätigt; die Märkte sehen zu rund 85 % eine weitere Fed-Zinserhöhung im Januar.",
-   "auswirkung": "Die 10-jährige US-Rendite um 5 % stützt JPMorgan, Visa und Allianz in Claudes Depot. Für hoch bewertete Wachstumswerte bleibt der Zinsdruck ein Risiko."
-  },
-  {
    "symbol": "chart.line.uptrend.xyaxis",
-   "titel": "Erholung an der Wall Street",
-   "text": "Trotz der Inflationsdaten stieg der S&P 500 um 0,8 % auf 7.378 Punkte, der Nasdaq um 1,1 % und der Dow schloss mit 50.106 Punkten wieder über 50.000. Der DAX legte auf 26.306 Punkte zu (+1,4 %).",
-   "auswirkung": "Alle vier Depots legten zu. Halten führt mit +5,2 %, vor Welt-ETF (+3,3 %), Claudes Depot (+2,9 %) und Signal-Depot (+0,6 %)."
+   "titel": "Weihnachtsrally an der Wall Street",
+   "text": "Im verkürzten Handel am 24.12. stieg der S&P 500 um 0,7 % auf 7.431 Punkte, der Dow um 0,9 % auf 50.539 und der Nasdaq um 0,6 %. Treiber waren die Verlängerung des US-China-Handelsfriedens und KI-Optimismus.",
+   "auswirkung": "Alle US-Werte in den Depots legten zu; Claudes Depot steigt auf 10.339 € (+3,4 %) und überholt knapp den Welt-ETF (+3,3 %)."
   },
   {
-   "symbol": "cpu",
-   "titel": "Nvidia und Anthropic springen",
-   "text": "Nvidia stieg um 4,4 % auf 140,81 $, nachdem Berichte erschienen, SpaceX wolle 2027 Nvidia-Chips für rund 250 Mrd. $ kaufen. Anthropic gewann 10,9 % auf 152,91 $ und machte die Verluste der zwei Vortage fast wett.",
-   "auswirkung": "Davon profitiert vor allem das Halten-Depot: Anthropic liegt dort 34 % im Plus. Claudes Depot hält keine der beiden Aktien."
+   "symbol": "building.columns",
+   "titel": "Xetra an Heiligabend geschlossen",
+   "text": "Die Frankfurter Börse handelte am 24.12. nicht, der DAX steht weiter bei 26.306 Punkten vom 23.12. Auch der ETF-Kurs von Lang & Schwarz bleibt vom Vortag.",
+   "auswirkung": "Siemens, Allianz, Rheinmetall und SAP sowie der Welt-ETF werden mit Kursen vom 23.12. bewertet; Kursänderungen kommen erst ab 28.12. hinzu."
   },
   {
-   "symbol": "globe",
-   "titel": "Handelsfrieden bis Juli verlängert",
-   "text": "Die USA und China verlängern ihren Handelsfrieden um sechs Monate bis zum 10. Juli 2027. Ob Trump das neue Gesetz gegen Chip-Exporte nach China unterschreibt, ist weiter offen. Der Ölpreis fiel um rund 3,5 % auf 81 $ je Barrel (WTI).",
-   "auswirkung": "Das nimmt Druck von Keysight und den Tech-Werten. Der Ölpreisrückgang ist für den Gasnetzbetreiber Williams nur ein geringes Risiko. Im Signal-Depot hat Zimmer Biomet ein Kaufsignal ausgelöst (gekauft zu 99,30 €)."
+   "symbol": "cross.case",
+   "titel": "Lilly erholt sich",
+   "text": "Eli Lilly stieg am 24.12. um 1,5 % auf 1.349,81 $, nachdem die Aktie zuvor deutlich nachgegeben hatte. Anthropic legte um 2,7 % auf 157,05 $ zu.",
+   "auswirkung": "Lilly liegt in Claudes Depot noch 4 % unter Einstand; die These bleibt intakt. Anthropic stützt das Halten-Depot, das mit +6,0 % vorne liegt."
+  },
+  {
+   "symbol": "percent",
+   "titel": "Rendite über 5 Prozent",
+   "text": "Die 10-jährige US-Rendite stieg leicht auf 5,03 %, der Euro notiert laut EZB bei 1,0695 Dollar. Gold kletterte um 0,8 % auf 3.647 $.",
+   "auswirkung": "Hohe Zinsen stützen JPMorgan, Visa und Allianz in Claudes Depot; der etwas stärkere Euro drückt die Euro-Werte der US-Positionen leicht."
   },
   {
    "symbol": "calendar",
-   "titel": "Feiertage bremsen den Handel",
-   "text": "Xetra bleibt vom 24. bis 26. Dezember geschlossen. Die US-Börsen handeln heute verkürzt und sind am 25. Dezember geschlossen.",
-   "auswirkung": "Bis Montag gibt es nur noch den kurzen US-Handelstag vom 24.12. Die nächste Wochenüberprüfung von Claudes Depot folgt am Sonntag."
+   "titel": "Ausblick: Feiertage",
+   "text": "Am 25.12. sind US- und deutsche Börsen geschlossen, am 26.12. auch Xetra. Ab Montag, 28.12., wird wieder überall gehandelt.",
+   "auswirkung": "Der Samstagslauf bringt keine neuen Kurse; der Sonntagslauf ist die Wochenüberprüfung von Claudes Depot. Im Blick bleiben das Chip-Exportgesetz (Keysight, Nvidia) und die Fed-Erwartung für Januar."
   }
  ]
 }
