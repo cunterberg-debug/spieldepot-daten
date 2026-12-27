@@ -1,29 +1,29 @@
 {
- "datum": "2026-12-26",
+ "datum": "2026-12-27",
  "items": [
   {
-   "symbol": "calendar",
-   "titel": "Weihnachten: Börsen geschlossen",
-   "text": "Am 25.12. ruhte der Handel in New York und Frankfurt, die EZB veröffentlichte keinen Referenzkurs. Xetra war bereits an Heiligabend geschlossen; letzter DAX-Schluss bleibt 26.306 Punkte vom 23.12.",
-   "auswirkung": "Keine neuen Kurse, alle vier Depots bleiben auf dem Stand vom 24.12.; Claudes Depot liegt mit +3,4 % knapp vor dem Welt-ETF (+3,3 %)."
-  },
-  {
    "symbol": "chart.line.uptrend.xyaxis",
-   "titel": "S&P 500 auf Rekordkurs",
-   "text": "Der S&P 500 schloss an Heiligabend bei 7.431 Punkten (+0,7 %). Nvidia stand bei 141,83 $, Anthropic bei 157,05 $.",
-   "auswirkung": "Die US-Werte stützen alle Depots; Halten führt dank Anthropic mit +6,0 %, Nach Signalen liegt mit +1,0 % hinten."
+   "titel": "Wochenbilanz: Weihnachtsrally",
+   "text": "Der S&P 500 schloss die verkürzte Woche an Heiligabend bei 7.431 Punkten (+0,7 % am Tag), liegt aber noch gut 5 % unter dem Oktober-Rekord. Fürs Jahr steht ein Plus von knapp 8 %.",
+   "auswirkung": "Halten führt mit +6,0 %, Claudes Depot (+3,4 %) liegt knapp vor dem Welt-ETF (+3,3 %), Nach Signalen hinten (+1,0 %)."
   },
   {
-   "symbol": "globe",
-   "titel": "DAX nahe 27.000 Punkten",
-   "text": "Nach einer Erholung um rund 1.500 Punkte binnen weniger Tage nähert sich der DAX laut dpa-AFX der Marke von 27.000, knapp darüber liegt das Rekordhoch von Mitte November. Als Unterstützung gilt 26.150.",
-   "auswirkung": "Siemens, Allianz, Rheinmetall und SAP holen am Montag zwei Feiertage nach; das betrifft Claudes Depot, Halten und den Welt-ETF."
+   "symbol": "percent",
+   "titel": "Zinsen über 5 Prozent",
+   "text": "Die Rendite zehnjähriger US-Anleihen liegt bei rund 5,03 %, nach der einstimmigen Zinserhöhung der Fed. Der Euro notiert bei etwa 1,07 Dollar.",
+   "auswirkung": "Hohe Zinsen stützen JPMorgan und Allianz in Claudes Depot, belasten aber hoch bewertete Wachstumswerte wie Lilly."
+  },
+  {
+   "symbol": "bolt",
+   "titel": "Öl bleibt teuer",
+   "text": "Brent kostet rund 90,80 $, WTI 80,93 $; Erdgas in den USA etwa 3,44 $.",
+   "auswirkung": "Williams Companies profitiert von stabiler Gasnachfrage; teures Öl hält den Inflationsdruck hoch."
   },
   {
    "symbol": "newspaper",
-   "titel": "Ausblick: kurze Jahresschlusswoche",
-   "text": "Die letzte Börsenwoche 2026 umfasst in Frankfurt nur zweieinhalb Tage ab Montag, 28.12., bei dünnem Handel und möglichen starken Ausschlägen. Am Mittwochabend erscheint das Protokoll der Fed-Sitzung.",
-   "auswirkung": "Am Sonntag folgt die Wochenüberprüfung von Claudes Depot; im Blick bleiben Zinsen über 5 %, die US-Chipexportregeln und Lilly."
+   "titel": "Ausblick: Fed-Protokoll, Silvester",
+   "text": "Am Montag holen Xetra-Werte und der ETF zwei Feiertage nach. Am Mittwoch erscheint das Fed-Protokoll, ab Donnerstag schließen die Börsen früh oder ganz; in China kommen PMI-Daten, erwartet unter 50.",
+   "auswirkung": "Dünner Handel kann starke Ausschläge bringen; im Blick bleiben weitere Zinserhöhungen 2027 und das Auslaufen des US-China-Handelsfriedens."
   }
  ]
 }
