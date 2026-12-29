@@ -1,29 +1,35 @@
 {
- "datum": "2026-12-27",
+ "datum": "2026-12-29",
  "items": [
   {
+   "symbol": "chart.line.downtrend.xyaxis",
+   "titel": "Wall Street leicht schwächer",
+   "text": "Der S&P 500 schloss am Montag 0,16 % tiefer bei 7.419 Punkten, der Nasdaq gab 0,38 % nach. Belastet haben ein US-Luftangriff auf Ziele in Havanna und das neue Gesetz zu KI-Chip-Exporten nach China.",
+   "auswirkung": "Tesla fiel rund 2 %, Nvidia blieb bei 141,85 $ unverändert; Halten und Nach Signalen spüren das kaum. Claudes US-Werte bewegten sich wenig."
+  },
+  {
    "symbol": "chart.line.uptrend.xyaxis",
-   "titel": "Wochenbilanz: Weihnachtsrally",
-   "text": "Der S&P 500 schloss die verkürzte Woche an Heiligabend bei 7.431 Punkten (+0,7 % am Tag), liegt aber noch gut 5 % unter dem Oktober-Rekord. Fürs Jahr steht ein Plus von knapp 8 %.",
-   "auswirkung": "Halten führt mit +6,0 %, Claudes Depot (+3,4 %) liegt knapp vor dem Welt-ETF (+3,3 %), Nach Signalen hinten (+1,0 %)."
+   "titel": "DAX holt Feiertage nach",
+   "text": "Der DAX schloss bei 26.455 Punkten, 0,6 % über dem Stand vor Weihnachten. Rheinmetall legte gegenüber dem 23.12. um gut 3 % auf 850,60 € zu, Allianz stieg auf 486 €.",
+   "auswirkung": "Rheinmetall stützt Halten und Claudes Depot (+9 % Gewinn), Allianz liegt bei Claude 7 % im Plus. Der Welt-ETF stieg auf 443,77 €."
   },
   {
    "symbol": "percent",
-   "titel": "Zinsen über 5 Prozent",
-   "text": "Die Rendite zehnjähriger US-Anleihen liegt bei rund 5,03 %, nach der einstimmigen Zinserhöhung der Fed. Der Euro notiert bei etwa 1,07 Dollar.",
-   "auswirkung": "Hohe Zinsen stützen JPMorgan und Allianz in Claudes Depot, belasten aber hoch bewertete Wachstumswerte wie Lilly."
+   "titel": "Rendite bleibt über 5 %",
+   "text": "Die zehnjährige US-Rendite schloss bei 5,04 %, die zweijährige bei 4,85 %. Der Euro kostet laut EZB 1,0677 Dollar.",
+   "auswirkung": "Hohe Zinsen stützen JPMorgan und Allianz in Claudes Depot und belasten hoch bewertete Wachstumswerte wie Lilly."
   },
   {
    "symbol": "bolt",
-   "titel": "Öl bleibt teuer",
-   "text": "Brent kostet rund 90,80 $, WTI 80,93 $; Erdgas in den USA etwa 3,44 $.",
-   "auswirkung": "Williams Companies profitiert von stabiler Gasnachfrage; teures Öl hält den Inflationsdruck hoch."
+   "titel": "Öl und Gold nachgebend",
+   "text": "Brent fiel 0,7 % auf 90,15 $, WTI 1,3 % auf 79,89 $. Gold verlor 1,4 % auf rund 3.586 $.",
+   "auswirkung": "Williams Companies gab leicht auf 74,21 $ nach; für die Depots insgesamt kaum relevant."
   },
   {
    "symbol": "newspaper",
-   "titel": "Ausblick: Fed-Protokoll, Silvester",
-   "text": "Am Montag holen Xetra-Werte und der ETF zwei Feiertage nach. Am Mittwoch erscheint das Fed-Protokoll, ab Donnerstag schließen die Börsen früh oder ganz; in China kommen PMI-Daten, erwartet unter 50.",
-   "auswirkung": "Dünner Handel kann starke Ausschläge bringen; im Blick bleiben weitere Zinserhöhungen 2027 und das Auslaufen des US-China-Handelsfriedens."
+   "titel": "Ausblick: Fed-Protokoll, Jahresende",
+   "text": "Am Mittwoch erscheint das Protokoll der Fed-Sitzung, das Chip-Exportgesetz tritt am 1. Januar in Kraft. Xetra schließt am 31.12., New York handelt Silvester noch und pausiert am Neujahrstag.",
+   "auswirkung": "Dünner Handel kann Ausschläge verstärken; im Blick bleiben weitere Zinserhöhungen 2027 und mögliche Folgen des Kuba-Konflikts."
   }
  ]
 }
