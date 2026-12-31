@@ -1,35 +1,35 @@
 {
- "datum": "2026-12-30",
+ "datum": "2026-12-31",
  "items": [
   {
-   "symbol": "chart.line.downtrend.xyaxis",
-   "titel": "Tech belastet Wall Street",
-   "text": "Der S&P 500 schloss am Dienstag 0,34 % tiefer bei 7.393 Punkten, der Nasdaq verlor 0,61 %. Chipwerte gaben nach, Micron fiel 4,5 %, Nvidia 1,2 % auf 140,11 $.",
-   "auswirkung": "Alphabet (−1,6 %) und Tesla (−0,4 %) drückten Halten und Claudes Depot leicht; Amazon blieb stabil bei 273,99 $."
+   "symbol": "building.columns",
+   "titel": "Fed-Protokoll deutet Erhöhungen an",
+   "text": "Laut Protokoll der Dezembersitzung sehen fast alle Fed-Mitglieder steigende Inflationsrisiken, einige wollten sogar einen halben Punkt anheben. Der Markt rechnet mit hoher Wahrscheinlichkeit mit einer weiteren Erhöhung im Januar.",
+   "auswirkung": "Höhere Zinsen stützen JPMorgan und Allianz in Claudes Depot und belasten zinsempfindliche Wachstumswerte wie Lilly."
   },
   {
-   "symbol": "percent",
-   "titel": "Zehnjährige Rendite bei 5,07 %",
-   "text": "Die US-Rendite für zehn Jahre stieg von 5,04 % auf 5,07 %, die zweijährige blieb bei 4,85 %. Beim S&P 500 fiel die 50-Tage-Linie unter die 200-Tage-Linie, erstmals seit April 2025.",
-   "auswirkung": "Steigende Zinsen stützen JPMorgan und Allianz in Claudes Depot, belasten aber Lilly; der Dollar wurde etwas fester, der Euro kostet laut EZB 1,0662 $."
+   "symbol": "chart.line.downtrend.xyaxis",
+   "titel": "Dritter Verlusttag an Wall Street",
+   "text": "Der S&P 500 fiel um 0,84 % auf 7.331 Punkte, der Dow um 0,98 % unter 50.000. Nvidia verlor 2,5 % auf 136,67 $, Alphabet 1,2 % auf 282,05 $.",
+   "auswirkung": "Alphabet, Amazon (−0,8 %) und JPMorgan (−1,0 %) drückten Claudes Depot leicht auf 10.359,76 € (+3,60 %); Nvidia belastet Halten und bleibt im Signaldepot ohne Signal."
   },
   {
    "symbol": "chart.line.uptrend.xyaxis",
-   "titel": "DAX leicht im Plus",
-   "text": "Der DAX schloss bei 26.494 Punkten (+0,15 %). Rheinmetall stieg 1,3 % auf 861,90 €, SAP 0,8 % auf 193,16 €.",
-   "auswirkung": "Rheinmetall stützt Halten und Claudes Depot; der Welt-ETF stieg auf 444,50 € und zog an Claudes Depot vorbei."
+   "titel": "DAX schließt Jahr im Plus",
+   "text": "Am letzten Xetra-Tag 2026 stieg der DAX bis zum frühen Schluss um 14 Uhr um 0,35 % auf 26.585 Punkte, der achte Gewinntag in Folge; aufs Jahr ein Plus von rund 8,6 %. SAP gewann 1,2 % auf 195,50 €, Siemens 0,8 % auf 266,65 €.",
+   "auswirkung": "SAP und Rheinmetall (863,00 €) stützen Halten, Siemens Claudes Depot; der Welt-ETF stieg auf 446,60 € (+4,25 %) und liegt vor Claudes Depot."
   },
   {
-   "symbol": "bolt",
-   "titel": "Öl und Gold schwächer",
-   "text": "US-Rohöl fiel um 1,5 % auf rund 78,73 $, Gold um 1,4 % auf rund 3.554 $. Energiewerte legten dennoch 1,3 % zu.",
-   "auswirkung": "Williams Companies blieb mit 74,47 $ fast unverändert; für die Depots kaum relevant."
+   "symbol": "dollarsign.circle",
+   "titel": "Dollar fest, Öl schwächer",
+   "text": "Der EZB-Referenzkurs fiel auf 1,0597 $ je Euro, der Dollarindex erreichte ein 22-Monats-Hoch. Brent gab nach einem US-Lageranstieg 2,6 % auf 87,03 $ nach.",
+   "auswirkung": "Der festere Dollar federt in Euro gerechnet die US-Verluste in allen Depots ab; der Ölrückgang ist für Williams als Pipeline-Betreiber kaum relevant."
   },
   {
-   "symbol": "newspaper",
-   "titel": "Ausblick: Fed-Protokoll",
-   "text": "Am Mittwochabend um 20 Uhr deutscher Zeit erscheint das Protokoll der Fed-Sitzung vom Dezember, Donnerstag folgen die Erstanträge auf Arbeitslosenhilfe. Xetra hat an Silvester und Neujahr geschlossen.",
-   "auswirkung": "Ein Signal für weitere Zinserhöhungen würde Wachstumswerte bei Halten und Claude belasten; der 30.12. ist der letzte Xetra-Handelstag 2026."
+   "symbol": "calendar",
+   "titel": "Ausblick: Silvester und Januar",
+   "text": "Xetra bleibt bis Montag, 4. Januar, geschlossen; die Wall Street handelt heute ein letztes Mal 2026, dazu kommen Erstanträge auf Arbeitslosenhilfe, am 1. Januar ist sie zu. Zum Jahreswechsel tritt das US-Gesetz zu Chip-Exporten nach China in Kraft.",
+   "auswirkung": "Bis Montag bewegen sich nur die US-Werte; Chipwerte wie Nvidia und Keysight sind wegen des Exportgesetzes im Blick, die Wochenüberprüfung am Sonntag prüft Lilly bei steigenden Zinsen."
   }
  ]
 }
