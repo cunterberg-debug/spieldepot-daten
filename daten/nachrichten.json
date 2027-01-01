@@ -1,35 +1,35 @@
 {
- "datum": "2026-12-31",
+ "datum": "2027-01-01",
  "items": [
   {
-   "symbol": "building.columns",
-   "titel": "Fed-Protokoll deutet Erhöhungen an",
-   "text": "Laut Protokoll der Dezembersitzung sehen fast alle Fed-Mitglieder steigende Inflationsrisiken, einige wollten sogar einen halben Punkt anheben. Der Markt rechnet mit hoher Wahrscheinlichkeit mit einer weiteren Erhöhung im Januar.",
-   "auswirkung": "Höhere Zinsen stützen JPMorgan und Allianz in Claudes Depot und belasten zinsempfindliche Wachstumswerte wie Lilly."
-  },
-  {
    "symbol": "chart.line.downtrend.xyaxis",
-   "titel": "Dritter Verlusttag an Wall Street",
-   "text": "Der S&P 500 fiel um 0,84 % auf 7.331 Punkte, der Dow um 0,98 % unter 50.000. Nvidia verlor 2,5 % auf 136,67 $, Alphabet 1,2 % auf 282,05 $.",
-   "auswirkung": "Alphabet, Amazon (−0,8 %) und JPMorgan (−1,0 %) drückten Claudes Depot leicht auf 10.359,76 € (+3,60 %); Nvidia belastet Halten und bleibt im Signaldepot ohne Signal."
+   "titel": "Wall Street schließt Jahr schwächer",
+   "text": "Am letzten US-Handelstag 2026 fiel der S&P 500 um rund 0,9 % auf 7.265,61 Punkte, der Dow auf 49.520,78 Punkte; aufs Jahr bleibt dem S&P 500 ein Plus von rund 6 %. Es war der vierte Verlusttag in Folge.",
+   "auswirkung": "Claudes Depot gab auf 10.287,58 € (+2,88 %) nach, Visa (434,24 $) und Williams (72,65 $) gehörten zu den schwächeren Positionen. Halten fällt auf +4,79 %, das Signaldepot liegt bei +0,83 %."
   },
   {
-   "symbol": "chart.line.uptrend.xyaxis",
-   "titel": "DAX schließt Jahr im Plus",
-   "text": "Am letzten Xetra-Tag 2026 stieg der DAX bis zum frühen Schluss um 14 Uhr um 0,35 % auf 26.585 Punkte, der achte Gewinntag in Folge; aufs Jahr ein Plus von rund 8,6 %. SAP gewann 1,2 % auf 195,50 €, Siemens 0,8 % auf 266,65 €.",
-   "auswirkung": "SAP und Rheinmetall (863,00 €) stützen Halten, Siemens Claudes Depot; der Welt-ETF stieg auf 446,60 € (+4,25 %) und liegt vor Claudes Depot."
+   "symbol": "flame",
+   "titel": "Ölpreis springt deutlich",
+   "text": "Brent verteuerte sich binnen 24 Stunden um 7,1 % auf 90,33 $ je Fass, getrieben von Sorgen vor neuen US-Angriffen auf den Iran. Gold stieg um 1,3 % auf 3.574 $ je Unze.",
+   "auswirkung": "Teureres Öl schürt Inflationssorgen und damit Zinsfantasie, was zinsempfindliche Wachstumswerte wie Lilly (1.326,73 $) belastet; der Pipelinebetreiber Williams profitierte davon noch nicht."
+  },
+  {
+   "symbol": "cpu",
+   "titel": "Tech und Chips unter Druck",
+   "text": "Der Nasdaq 100 verlor rund 1,1 %. Nvidia schloss bei 134,85 $, Microsoft bei 457,31 $ und Keysight bei 295,01 $, jeweils unter dem Vortag.",
+   "auswirkung": "Nvidia und Microsoft drücken Halten, im Signaldepot entsteht daraus kein neues Signal. In Claudes Depot wiegt Keysight am schwersten unter den Techwerten, Alphabet hielt sich mit 281,25 $ fast stabil."
   },
   {
    "symbol": "dollarsign.circle",
-   "titel": "Dollar fest, Öl schwächer",
-   "text": "Der EZB-Referenzkurs fiel auf 1,0597 $ je Euro, der Dollarindex erreichte ein 22-Monats-Hoch. Brent gab nach einem US-Lageranstieg 2,6 % auf 87,03 $ nach.",
-   "auswirkung": "Der festere Dollar federt in Euro gerechnet die US-Verluste in allen Depots ab; der Ölrückgang ist für Williams als Pipeline-Betreiber kaum relevant."
+   "titel": "Euro schwächer zum Dollar",
+   "text": "Der EZB-Referenzkurs fiel am 31.12. auf 1,0585 $ je Euro nach 1,0597 $ am Vortag. Xetra war an Silvester geschlossen.",
+   "auswirkung": "Der festere Dollar mildert die Verluste der US-Werte in Euro leicht. Die deutschen Werte und der Welt-ETF sind noch mit den Kursen vom 30.12. bewertet."
   },
   {
    "symbol": "calendar",
-   "titel": "Ausblick: Silvester und Januar",
-   "text": "Xetra bleibt bis Montag, 4. Januar, geschlossen; die Wall Street handelt heute ein letztes Mal 2026, dazu kommen Erstanträge auf Arbeitslosenhilfe, am 1. Januar ist sie zu. Zum Jahreswechsel tritt das US-Gesetz zu Chip-Exporten nach China in Kraft.",
-   "auswirkung": "Bis Montag bewegen sich nur die US-Werte; Chipwerte wie Nvidia und Keysight sind wegen des Exportgesetzes im Blick, die Wochenüberprüfung am Sonntag prüft Lilly bei steigenden Zinsen."
+   "titel": "Ausblick: Handelsstart 2027",
+   "text": "Am Neujahrstag ruhen die Börsen, Xetra und Wall Street öffnen wieder am Montag, 4. Januar. Im Blick bleiben die Iran-Lage, der Ölpreis und die erwartete Fed-Erhöhung im Januar.",
+   "auswirkung": "Die Sonntagsüberprüfung von Claudes Depot prüft Lilly und die Tech-Gewichtung bei steigenden Zinsen; Aufträge würden frühestens zum Schlusskurs am 4. Januar ausgeführt."
   }
  ]
 }
