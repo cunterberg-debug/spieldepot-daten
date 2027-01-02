@@ -1,35 +1,29 @@
 {
- "datum": "2027-01-01",
+ "datum": "2027-01-02",
  "items": [
   {
+   "symbol": "calendar",
+   "titel": "Neujahr ohne Handel",
+   "text": "Am 1. Januar ruhten Xetra, die Wall Street und der EZB-Referenzkurs; neue Schlusskurse gibt es daher heute keine. Die Depots stehen weiter auf dem Stand vom 31.12.",
+   "auswirkung": "Alle vier Depots bleiben unverändert: Halten +4,79 %, Welt-ETF +4,25 %, Claudes Depot +2,88 %, Signaldepot +0,83 %."
+  },
+  {
    "symbol": "chart.line.downtrend.xyaxis",
-   "titel": "Wall Street schließt Jahr schwächer",
-   "text": "Am letzten US-Handelstag 2026 fiel der S&P 500 um rund 0,9 % auf 7.265,61 Punkte, der Dow auf 49.520,78 Punkte; aufs Jahr bleibt dem S&P 500 ein Plus von rund 6 %. Es war der vierte Verlusttag in Folge.",
-   "auswirkung": "Claudes Depot gab auf 10.287,58 € (+2,88 %) nach, Visa (434,24 $) und Williams (72,65 $) gehörten zu den schwächeren Positionen. Halten fällt auf +4,79 %, das Signaldepot liegt bei +0,83 %."
+   "titel": "US-Börsen: schwache Feiertagswoche",
+   "text": "Der S&P 500 fiel von 7.430,93 Punkten an Heiligabend auf 7.265,61 Punkte zum Jahresende, ein Minus von rund 2,2 % mit vier Verlusttagen in Folge.",
+   "auswirkung": "Die US-Lastigkeit drückt vor allem Claudes Depot und Halten; im Signaldepot entstand daraus kein neues Signal."
   },
   {
-   "symbol": "flame",
-   "titel": "Ölpreis springt deutlich",
-   "text": "Brent verteuerte sich binnen 24 Stunden um 7,1 % auf 90,33 $ je Fass, getrieben von Sorgen vor neuen US-Angriffen auf den Iran. Gold stieg um 1,3 % auf 3.574 $ je Unze.",
-   "auswirkung": "Teureres Öl schürt Inflationssorgen und damit Zinsfantasie, was zinsempfindliche Wachstumswerte wie Lilly (1.326,73 $) belastet; der Pipelinebetreiber Williams profitierte davon noch nicht."
-  },
-  {
-   "symbol": "cpu",
-   "titel": "Tech und Chips unter Druck",
-   "text": "Der Nasdaq 100 verlor rund 1,1 %. Nvidia schloss bei 134,85 $, Microsoft bei 457,31 $ und Keysight bei 295,01 $, jeweils unter dem Vortag.",
-   "auswirkung": "Nvidia und Microsoft drücken Halten, im Signaldepot entsteht daraus kein neues Signal. In Claudes Depot wiegt Keysight am schwersten unter den Techwerten, Alphabet hielt sich mit 281,25 $ fast stabil."
-  },
-  {
-   "symbol": "dollarsign.circle",
-   "titel": "Euro schwächer zum Dollar",
-   "text": "Der EZB-Referenzkurs fiel am 31.12. auf 1,0585 $ je Euro nach 1,0597 $ am Vortag. Xetra war an Silvester geschlossen.",
-   "auswirkung": "Der festere Dollar mildert die Verluste der US-Werte in Euro leicht. Die deutschen Werte und der Welt-ETF sind noch mit den Kursen vom 30.12. bewertet."
+   "symbol": "chart.line.uptrend.xyaxis",
+   "titel": "DAX stemmt sich dagegen",
+   "text": "Der DAX stieg von 26.305,62 Punkten am 23.12. auf 26.585,06 Punkte am 30.12., rund 1,1 % mehr. Der Euro gab zum Dollar von 1,0695 $ auf 1,0585 $ nach.",
+   "auswirkung": "Die deutschen Werte Allianz, Siemens und Rheinmetall stützen Claudes Depot; der festere Dollar mildert die US-Verluste in Euro."
   },
   {
    "symbol": "calendar",
-   "titel": "Ausblick: Handelsstart 2027",
-   "text": "Am Neujahrstag ruhen die Börsen, Xetra und Wall Street öffnen wieder am Montag, 4. Januar. Im Blick bleiben die Iran-Lage, der Ölpreis und die erwartete Fed-Erhöhung im Januar.",
-   "auswirkung": "Die Sonntagsüberprüfung von Claudes Depot prüft Lilly und die Tech-Gewichtung bei steigenden Zinsen; Aufträge würden frühestens zum Schlusskurs am 4. Januar ausgeführt."
+   "titel": "Ausblick: Handelsstart Montag",
+   "text": "Xetra und Wall Street öffnen am Montag, 4. Januar, wieder. Im Blick bleiben Ölpreis und Iran-Lage sowie die Zinserwartungen nach dem falkenhaften Fed-Protokoll.",
+   "auswirkung": "Die Wochenüberprüfung am Sonntag entscheidet über Lilly, die Tech-Gewichtung und das Bargeld in Claudes Depot; Aufträge würden frühestens zum Schlusskurs am 4. Januar ausgeführt."
   }
  ]
 }
